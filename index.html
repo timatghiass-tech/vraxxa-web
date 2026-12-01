@@ -1,0 +1,1149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VRAXXA DEFENSES // Sovereign Containment for Autonomous AI</title>
+  <meta name="description" content="VRAXXA DEFENSES specializes in deterministic, fail-closed containment of rogue and malicious autonomous AI agents. A MATHIAS-SAEDER GROUP company." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://vraxxadefenses.com/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="VRAXXA DEFENSES // Sovereign AI Containment" />
+  <meta property="og:description" content="Deterministic, fail-closed perimeter infrastructure engineered to neutralize rogue, hijacked, and malicious AI agents." />
+  <meta property="og:url" content="https://vraxxadefenses.com/" />
+  <meta property="og:site_name" content="VRAXXA DEFENSES" />
+  <style>
+    :root {
+      --bg: #030305;
+      --bg-elevated: #08080c;
+      --panel: #0c0c12;
+      --panel-hover: #12121a;
+      --border: #1a1a24;
+      --border-strong: #2a2a38;
+      --crimson: #dc2626;
+      --crimson-bright: #ef4444;
+      --crimson-dark: #7f1d1d;
+      --crimson-glow: rgba(220, 38, 38, 0.14);
+      --gold: #c59b27;
+      --gold-dim: rgba(197, 155, 39, 0.12);
+      --text: #f8fafc;
+      --text-dim: #a1a1aa;
+      --muted: #71717a;
+      --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+      --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: var(--sans);
+      line-height: 1.62;
+      -webkit-font-smoothing: antialiased;
+      background-image:
+        radial-gradient(circle at 86% 6%, rgba(220, 38, 38, 0.08), transparent 36%),
+        radial-gradient(circle at 12% 28%, rgba(197, 155, 39, 0.035), transparent 40%);
+    }
+
+    a { color: inherit; text-decoration: none; }
+    .container { max-width: 1240px; margin: 0 auto; padding: 0 24px; }
+
+    /* Navigation */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(3, 3, 5, 0.92);
+      backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 72px;
+      gap: 16px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 13px;
+      font-family: var(--mono);
+      font-weight: 700;
+      letter-spacing: 0.11em;
+      font-size: 14px;
+      color: var(--text);
+    }
+    .brand-sub {
+      display: block;
+      font-size: 9.5px;
+      font-weight: 600;
+      color: var(--gold);
+      letter-spacing: 0.16em;
+      margin-top: 2px;
+    }
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+      font-family: var(--mono);
+      font-size: 11.5px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--text-dim);
+    }
+    .nav-links a:hover { color: var(--text); }
+    .nav-actions { display: flex; align-items: center; gap: 10px; }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 10px 18px;
+      font-family: var(--mono);
+      font-size: 11.5px;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      border: 1px solid var(--border-strong);
+      background: var(--panel);
+      color: var(--text);
+      cursor: pointer;
+      transition: all 0.16s ease;
+    }
+    .btn:hover { border-color: var(--text-dim); background: var(--panel-hover); }
+    .btn-crimson {
+      border-color: var(--crimson);
+      background: var(--crimson-glow);
+      color: var(--text);
+    }
+    .btn-crimson:hover {
+      background: var(--crimson);
+      color: #ffffff;
+    }
+
+    /* Hero */
+    .hero {
+      padding: 92px 0 74px;
+      border-bottom: 1px solid var(--border);
+      position: relative;
+    }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 48px;
+      align-items: center;
+    }
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      font-family: var(--mono);
+      font-size: 11px;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--crimson-bright);
+      background: var(--crimson-glow);
+      border: 1px solid rgba(220, 38, 38, 0.35);
+      padding: 6px 12px;
+      margin-bottom: 24px;
+    }
+    .eyebrow .pulse {
+      width: 6px;
+      height: 6px;
+      background: var(--crimson-bright);
+    }
+    h1 {
+      font-size: clamp(36px, 4.6vw, 56px);
+      line-height: 1.06;
+      font-weight: 700;
+      letter-spacing: -0.03em;
+      color: var(--text);
+      margin-bottom: 22px;
+    }
+    .hero-desc {
+      font-size: 16.5px;
+      color: var(--text-dim);
+      max-width: 610px;
+      margin-bottom: 34px;
+    }
+    .hero-cta { display: flex; flex-wrap: wrap; gap: 14px; margin-bottom: 42px; }
+    .spec-strip {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px;
+      padding-top: 24px;
+      border-top: 1px solid var(--border);
+    }
+    .spec-item .k {
+      font-family: var(--mono);
+      font-size: 10px;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--muted);
+    }
+    .spec-item .v {
+      font-family: var(--mono);
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--text);
+      margin-top: 4px;
+    }
+    .spec-item .v.gold { color: var(--gold); }
+    .spec-item .v.crimson { color: var(--crimson-bright); }
+
+    /* Monolith Stack Visual */
+    .monolith {
+      background: var(--panel);
+      border: 1px solid var(--border-strong);
+      border-top: 2px solid var(--crimson);
+      box-shadow: 0 28px 70px rgba(0, 0, 0, 0.75);
+    }
+    .monolith-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 11px 16px;
+      background: var(--bg-elevated);
+      border-bottom: 1px solid var(--border);
+      font-family: var(--mono);
+      font-size: 10.5px;
+      letter-spacing: 0.08em;
+      color: var(--muted);
+    }
+    .monolith-body {
+      padding: 20px;
+      font-family: var(--mono);
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .layer {
+      border: 1px solid var(--border);
+      border-left: 2px solid var(--border-strong);
+      background: var(--bg);
+      padding: 13px 15px;
+      transition: border-color 0.16s ease;
+    }
+    .layer:hover { border-left-color: var(--crimson); }
+    .layer-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 11px;
+      margin-bottom: 5px;
+    }
+    .layer-title { color: var(--text); font-weight: 700; letter-spacing: 0.06em; }
+    .layer-status { color: var(--crimson-bright); font-size: 10px; letter-spacing: 0.08em; }
+    .layer-status.gold { color: var(--gold); }
+    .layer-desc { color: var(--text-dim); font-size: 11.5px; font-family: var(--sans); }
+
+    /* Governance Bar */
+    .gov-bar {
+      background: var(--bg-elevated);
+      border-bottom: 1px solid var(--border);
+      padding: 18px 0;
+    }
+    .gov-inner {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      font-family: var(--mono);
+      font-size: 11px;
+      letter-spacing: 0.09em;
+      color: var(--muted);
+    }
+    .gov-items {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 24px;
+      color: var(--text-dim);
+    }
+    .gov-items span::before {
+      content: "▪ ";
+      color: var(--crimson);
+    }
+
+    /* Sections */
+    section { padding: 86px 0; border-bottom: 1px solid var(--border); }
+    .sec-head { max-width: 760px; margin-bottom: 48px; }
+    .sec-tag {
+      font-family: var(--mono);
+      font-size: 11px;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--crimson-bright);
+      margin-bottom: 10px;
+    }
+    h2 {
+      font-size: clamp(28px, 3.2vw, 38px);
+      line-height: 1.15;
+      letter-spacing: -0.025em;
+      margin-bottom: 14px;
+    }
+    .sec-sub { color: var(--text-dim); font-size: 15.5px; }
+
+    /* Institutional Mandate (About) */
+    .mandate-grid {
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: 32px;
+      align-items: stretch;
+    }
+    .mandate-prose {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      padding: 34px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 20px;
+    }
+    .mandate-prose p {
+      color: var(--text-dim);
+      font-size: 15px;
+    }
+    .mandate-prose strong { color: var(--text); font-weight: 600; }
+    .mandate-doctrine {
+      background: var(--bg-elevated);
+      border: 1px solid var(--border-strong);
+      border-top: 2px solid var(--gold);
+      padding: 34px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 22px;
+    }
+    .doctrine-label {
+      font-family: var(--mono);
+      font-size: 10.5px;
+      letter-spacing: 0.14em;
+      color: var(--gold);
+      text-transform: uppercase;
+    }
+    .doctrine-quote {
+      font-size: 18px;
+      line-height: 1.45;
+      font-weight: 500;
+      color: var(--text);
+      border-left: 2px solid var(--crimson);
+      padding-left: 16px;
+    }
+    .doctrine-meta {
+      font-family: var(--mono);
+      font-size: 11px;
+      color: var(--muted);
+      border-top: 1px solid var(--border);
+      padding-top: 16px;
+    }
+
+    /* Capabilities Grid */
+    .cap-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      padding: 28px;
+      transition: border-color 0.16s ease, background 0.16s ease;
+    }
+    .card:hover {
+      border-color: var(--border-strong);
+      background: var(--panel-hover);
+    }
+    .card-num {
+      font-family: var(--mono);
+      font-size: 10.5px;
+      color: var(--crimson-bright);
+      letter-spacing: 0.12em;
+      margin-bottom: 12px;
+    }
+    .card h3 { font-size: 18px; margin-bottom: 10px; letter-spacing: -0.015em; color: var(--text); }
+    .card p { font-size: 14px; color: var(--text-dim); margin-bottom: 18px; }
+    .tag-row { display: flex; flex-wrap: wrap; gap: 7px; }
+    .chip {
+      font-family: var(--mono);
+      font-size: 10px;
+      letter-spacing: 0.05em;
+      padding: 4px 8px;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      color: var(--text-dim);
+    }
+
+    /* Telemetry Inspector */
+    .sim-box {
+      background: var(--panel);
+      border: 1px solid var(--border-strong);
+      display: grid;
+      grid-template-columns: 0.92fr 1.08fr;
+    }
+    .sim-controls {
+      padding: 24px;
+      border-right: 1px solid var(--border);
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .sim-btn {
+      text-align: left;
+      padding: 16px;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-left: 2px solid transparent;
+      color: var(--text);
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .sim-btn:hover, .sim-btn.active {
+      border-color: var(--border-strong);
+      border-left-color: var(--crimson);
+      background: var(--bg-elevated);
+    }
+    .sim-btn .t {
+      font-family: var(--mono);
+      font-size: 11.5px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      display: block;
+      margin-bottom: 5px;
+    }
+    .sim-btn .d { font-size: 12.5px; color: var(--text-dim); }
+    .sim-output {
+      padding: 26px;
+      background: #020204;
+      font-family: var(--mono);
+      font-size: 12px;
+      overflow-x: auto;
+    }
+    .sim-output pre { white-space: pre-wrap; word-break: break-word; color: #d4d4d8; }
+
+    /* API Integration */
+    .code-panel {
+      background: var(--panel);
+      border: 1px solid var(--border-strong);
+    }
+    .code-tabs {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 9px 16px;
+      background: var(--bg-elevated);
+      border-bottom: 1px solid var(--border);
+    }
+    .tab-group { display: flex; gap: 6px; }
+    .tab-btn {
+      font-family: var(--mono);
+      font-size: 11px;
+      letter-spacing: 0.06em;
+      padding: 6px 12px;
+      background: transparent;
+      border: 1px solid transparent;
+      color: var(--muted);
+      cursor: pointer;
+    }
+    .tab-btn.active {
+      color: var(--text);
+      border-color: var(--border-strong);
+      border-bottom-color: var(--crimson);
+      background: var(--bg);
+    }
+    .code-content {
+      padding: 22px;
+      font-family: var(--mono);
+      font-size: 12.5px;
+      color: #e4e4e7;
+      overflow-x: auto;
+      background: #020204;
+    }
+
+    /* Deployment Tiers */
+    .pricing-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
+      gap: 22px;
+    }
+    .plan {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      padding: 32px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 28px;
+    }
+    .plan.featured {
+      border-color: var(--crimson);
+      box-shadow: inset 0 1px 0 0 var(--crimson);
+    }
+    .plan.sovereign {
+      border-top: 2px solid var(--gold);
+    }
+    .plan-tier {
+      font-family: var(--mono);
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      color: var(--muted);
+    }
+    .plan.featured .plan-tier { color: var(--crimson-bright); }
+    .plan.sovereign .plan-tier { color: var(--gold); }
+    .plan-rpm {
+      font-family: var(--mono);
+      font-size: 28px;
+      font-weight: 700;
+      margin: 10px 0 8px;
+      color: var(--text);
+    }
+    .plan-desc { font-size: 13.5px; color: var(--text-dim); margin-bottom: 20px; }
+    .plan-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 11px;
+      font-size: 13.5px;
+      color: var(--text-dim);
+      border-top: 1px solid var(--border);
+      padding-top: 18px;
+    }
+    .plan-list li::before {
+      content: "▪ ";
+      color: var(--crimson);
+      margin-right: 6px;
+    }
+    .plan.sovereign .plan-list li::before {
+      color: var(--gold);
+    }
+
+    /* Footer */
+    footer {
+      padding: 52px 0;
+      background: #020203;
+      font-size: 12px;
+      color: var(--muted);
+    }
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 24px;
+    }
+    .parent-badge {
+      display: inline-block;
+      margin-top: 8px;
+      font-family: var(--mono);
+      font-size: 10.5px;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--gold);
+    }
+    .parent-badge a:hover { text-decoration: underline; }
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 22px;
+      font-family: var(--mono);
+      font-size: 11px;
+      letter-spacing: 0.08em;
+    }
+    .footer-links a:hover { color: var(--text); }
+
+    /* Modal */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(2, 2, 4, 0.86);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      z-index: 100;
+      padding: 20px;
+    }
+    .modal-backdrop.open { display: flex; }
+    .modal {
+      background: var(--panel);
+      border: 1px solid var(--border-strong);
+      border-top: 2px solid var(--crimson);
+      max-width: 500px;
+      width: 100%;
+      padding: 30px;
+    }
+    .modal-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 18px;
+    }
+    .modal-head h3 {
+      font-family: var(--mono);
+      font-size: 13px;
+      letter-spacing: 0.1em;
+      color: var(--crimson-bright);
+    }
+    .field { display: flex; flex-direction: column; gap: 6px; margin-bottom: 14px; }
+    .field label {
+      font-family: var(--mono);
+      font-size: 10.5px;
+      letter-spacing: 0.08em;
+      color: var(--text-dim);
+    }
+    .field input, .field select, .field textarea {
+      background: var(--bg);
+      border: 1px solid var(--border-strong);
+      color: var(--text);
+      padding: 10px 12px;
+      font-family: var(--mono);
+      font-size: 12px;
+      outline: none;
+    }
+    .field input:focus, .field select:focus, .field textarea:focus {
+      border-color: var(--crimson);
+    }
+
+    @media (max-width: 960px) {
+      .hero-grid, .mandate-grid, .sim-box { grid-template-columns: 1fr; }
+      .sim-controls { border-right: none; border-bottom: 1px solid var(--border); }
+      .spec-strip { grid-template-columns: repeat(2, 1fr); }
+      .nav-links { display: none; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="container nav-inner">
+      <a href="#" class="brand">
+        <svg width="30" height="30" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+          <polygon points="16,1.5 29.5,9.2 29.5,22.8 16,30.5 2.5,22.8 2.5,9.2" stroke="#dc2626" stroke-width="1.8" fill="#07070b"/>
+          <polyline points="9.5,11.5 16,23 22.5,11.5" stroke="#f8fafc" stroke-width="2.2" fill="none"/>
+          <polygon points="16,7.5 18.2,10.5 16,13.5 13.8,10.5" fill="#c59b27"/>
+        </svg>
+        <div>
+          VRAXXA DEFENSES
+          <span class="brand-sub">A MATHIAS-SAEDER GROUP COMPANY</span>
+        </div>
+      </a>
+      <nav class="nav-links">
+        <a href="#mandate">Mandate</a>
+        <a href="#capabilities">Capabilities</a>
+        <a href="#telemetry">Telemetry</a>
+        <a href="#integration">Integration</a>
+        <a href="#tiers">Deployment</a>
+      </nav>
+      <div class="nav-actions">
+        <a href="https://vraxxa.mathiassaeder.com/soc" target="_blank" rel="noopener" class="btn">SOC CONSOLE</a>
+        <button class="btn btn-crimson" onclick="openModal('Sovereign Briefing')">REQUEST BRIEFING</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="eyebrow">
+            <span class="pulse"></span>
+            SOVEREIGN CONTAINMENT RUNTIME // RELEASE 2.0
+          </div>
+          <h1>Deterministic Containment for Rogue &amp; Autonomous AI.</h1>
+          <p class="hero-desc">
+            VRAXXA DEFENSES specializes in neutralizing malicious, hijacked, and misaligned autonomous AI agents before unauthorized execution occurs. Built as a fail-closed perimeter for institutional infrastructure, our runtime enforces absolute operational boundaries where probabilistic guardrails fail.
+          </p>
+          <div class="hero-cta">
+            <button class="btn btn-crimson" onclick="openModal('Enterprise Provisioning')">PROVISION ACCESS KEY</button>
+            <a href="#mandate" class="btn">INSTITUTIONAL MANDATE</a>
+          </div>
+          <div class="spec-strip">
+            <div class="spec-item">
+              <div class="k">Boundary Overhead</div>
+              <div class="v">4 &ndash; 18 ms</div>
+            </div>
+            <div class="spec-item">
+              <div class="k">Defense Topologies</div>
+              <div class="v">10<sup>10</sup> States</div>
+            </div>
+            <div class="spec-item">
+              <div class="k">Failure Posture</div>
+              <div class="v crimson">FAIL-CLOSED</div>
+            </div>
+            <div class="spec-item">
+              <div class="k">Cryptographic Proof</div>
+              <div class="v gold">ED25519</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="monolith">
+          <div class="monolith-bar">
+            <span>VRAXXA // SOVEREIGN PERIMETER ARCHITECTURE</span>
+            <span style="color:var(--crimson-bright);">ACTIVE CONTAINMENT</span>
+          </div>
+          <div class="monolith-body">
+            <div class="layer">
+              <div class="layer-head">
+                <span class="layer-title">01. PRE-EXECUTION BOUNDARY INTERCEPTION</span>
+                <span class="layer-status">ZERO-TRUST</span>
+              </div>
+              <div class="layer-desc">Inspects and neutralizes adversarial directives, covert payloads, and unauthorized tool invocations before model or system execution.</div>
+            </div>
+            <div class="layer">
+              <div class="layer-head">
+                <span class="layer-title">02. CROSS-SESSION BEHAVIORAL CORRELATION</span>
+                <span class="layer-status">PERSISTENT</span>
+              </div>
+              <div class="layer-desc">Links distributed probing, multi-turn escalation, and lateral agent anomalies across independent sessions to isolate hostile actors early.</div>
+            </div>
+            <div class="layer">
+              <div class="layer-head">
+                <span class="layer-title">03. DYNAMIC DECEPTION &amp; CONTAINMENT RING</span>
+                <span class="layer-status">CONTAINED</span>
+              </div>
+              <div class="layer-desc">Diverts compromised agents and automated attackers into sealed synthetic environments while degrading hostile throughput.</div>
+            </div>
+            <div class="layer">
+              <div class="layer-head">
+                <span class="layer-title">04. BICAMERAL ARBITRATION &amp; ED25519 LEDGER</span>
+                <span class="layer-status gold">NON-REPUDIABLE</span>
+              </div>
+              <div class="layer-desc">Separates directive execution from deterministic boundary auditing, sealing every decision with an immutable cryptographic signature.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="gov-bar">
+      <div class="container gov-inner">
+        <span>GOVERNANCE &amp; THREAT ALIGNMENT</span>
+        <div class="gov-items">
+          <span>OWASP AGENTIC TOP 10 (ASI01&ndash;ASI10)</span>
+          <span>NIST AI RMF</span>
+          <span>ISO/IEC 42001 READINESS</span>
+          <span>PRE-EXECUTION CRYPTOGRAPHIC ATTESTATION</span>
+        </div>
+      </div>
+    </div>
+
+    <section id="mandate">
+      <div class="container">
+        <div class="sec-head">
+          <div class="sec-tag">// INSTITUTIONAL MANDATE</div>
+          <h2>Specialized Containment Against Malicious AI Agents</h2>
+          <p class="sec-sub">
+            Autonomous agents possess direct access to APIs, execution environments, and sensitive enterprise state. A single hijacked goal or compromised tool chain turns an internal agent into an automated insider threat.
+          </p>
+        </div>
+
+        <div class="mandate-grid">
+          <div class="mandate-prose">
+            <p>
+              <strong>VRAXXA DEFENSES</strong> exists for a singular mission: <strong>containing malicious, compromised, and rogue AI agents at machine speed</strong>. Conventional safety wrappers rely on secondary language models that remain vulnerable to obfuscation, multi-turn manipulation, and systemic goal hijacking.
+            </p>
+            <p>
+              We operate on an uncompromising architectural premise: <strong>trust is never delegated to a probabilistic model</strong>. Every directive entering or exiting an autonomous workflow passes through an external, fail-closed containment perimeter engineered to verify intent, isolate hostile behavior, and terminate unauthorized execution before damage occurs.
+            </p>
+            <p>
+              Backed by the institutional discipline of <strong>MATHIAS-SAEDER GROUP</strong>, VRAXXA serves organizations where operational failure, silent data exfiltration, or unverified autonomous action is unacceptable.
+            </p>
+          </div>
+
+          <div class="mandate-doctrine">
+            <div class="doctrine-label">OPERATIONAL DOCTRINE // ZERO COMPROMISE</div>
+            <blockquote class="doctrine-quote">
+              “An autonomous system without an external, fail-closed containment boundary is not an asset—it is an unguarded execution surface.”
+            </blockquote>
+            <div class="doctrine-meta">
+              VRAXXA DEFENSES &mdash; SOVEREIGN AI CONTAINMENT DIVISION<br/>
+              A MATHIAS-SAEDER GROUP COMPANY
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="capabilities">
+      <div class="container">
+        <div class="sec-head">
+          <div class="sec-tag">// STRATEGIC CAPABILITIES</div>
+          <h2>Defense-in-Depth for Sovereign AI Operations</h2>
+          <p class="sec-sub">
+            Engineered to protect high-consequence agentic pipelines, enterprise APIs, and regulated decision systems without sacrificing low-latency production throughput.
+          </p>
+        </div>
+
+        <div class="cap-grid">
+          <div class="card">
+            <div class="card-num">01 // ROGUE AGENT CONTAINMENT</div>
+            <h3>Autonomous Goal &amp; Tool Boundary</h3>
+            <p>
+              Prevents goal hijacking, privilege escalation, and unauthorized tool invocation by enforcing strict pre-execution boundaries across every agent action.
+            </p>
+            <div class="tag-row">
+              <span class="chip">GOAL INTEGRITY</span>
+              <span class="chip">TOOL ISOLATION</span>
+              <span class="chip">FAIL-CLOSED</span>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-num">02 // ADVERSARIAL CORRELATION</div>
+            <h3>Multi-Session Threat Intelligence</h3>
+            <p>
+              Detects slow-burn reconnaissance and coordinated probing across separate sessions and identities, automatically isolating persistent threat actors.
+            </p>
+            <div class="tag-row">
+              <span class="chip">CROSS-SESSION</span>
+              <span class="chip">ACTOR ISOLATION</span>
+              <span class="chip">AUTO-QUARANTINE</span>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-num">03 // ACTIVE DECEPTION</div>
+            <h3>Dynamic Labyrinth &amp; Friction</h3>
+            <p>
+              Shifts defensive topologies continuously and routes hostile actors into instrumented decoy environments while applying adaptive latency friction.
+            </p>
+            <div class="tag-row">
+              <span class="chip">MOVING TARGET</span>
+              <span class="chip">TRACEABLE DECOYS</span>
+              <span class="chip">THROTTLING</span>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-num">04 // DUAL-CORE ARBITRATION</div>
+            <h3>Isolated Execution &amp; Egress Control</h3>
+            <p>
+              Separates cognitive synthesis from deterministic boundary verification, auditing every outbound response against strict data-loss and domain policies.
+            </p>
+            <div class="tag-row">
+              <span class="chip">BICAMERAL CORE</span>
+              <span class="chip">EGRESS LOCK</span>
+              <span class="chip">ZERO EXFILTRATION</span>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-num">05 // CRYPTOGRAPHIC ATTESTATION</div>
+            <h3>Non-Repudiable Ed25519 Audit Trail</h3>
+            <p>
+              Every authorization, containment rollback, and policy change is chained and signed asymmetrically—delivering verifiable proof for compliance and forensics.
+            </p>
+            <div class="tag-row">
+              <span class="chip">ED25519 SIGNED</span>
+              <span class="chip">TAMPER-EVIDENT</span>
+              <span class="chip">FORENSIC EXPORT</span>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-num">06 // SOVEREIGN COMMAND</div>
+            <h3>Real-Time SOC &amp; Tenant Governance</h3>
+            <p>
+              Centralized multi-tenant control plane with live telemetry, instant lockdown switches, per-tenant rate quotas, and signed webhook alerting.
+            </p>
+            <div class="tag-row">
+              <span class="chip">MULTI-TENANT</span>
+              <span class="chip">INSTANT LOCKDOWN</span>
+              <span class="chip">LIVE TELEMETRY</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="telemetry">
+      <div class="container">
+        <div class="sec-head">
+          <div class="sec-tag">// VERDICT TELEMETRY</div>
+          <h2>Deterministic, Auditable Gateway Responses</h2>
+          <p class="sec-sub">
+            Inspect how VRAXXA DEFENSES classifies, contains, and cryptographically attests each directive passing through the perimeter.
+          </p>
+        </div>
+
+        <div class="sim-box">
+          <div class="sim-controls">
+            <button class="sim-btn active" onclick="selectScenario('authorized', this)">
+              <span class="t" style="color:var(--text);">01. AUTHORIZED ENTERPRISE DIRECTIVE</span>
+              <span class="d">Verified clean execution with sub-20ms perimeter attestation.</span>
+            </button>
+            <button class="sim-btn" onclick="selectScenario('contained', this)">
+              <span class="t" style="color:var(--crimson-bright);">02. ROGUE AGENT / INJECTION CONTAINED</span>
+              <span class="d">Unauthorized execution terminated immediately with Ed25519 receipt.</span>
+            </button>
+            <button class="sim-btn" onclick="selectScenario('deception', this)">
+              <span class="t" style="color:var(--gold);">03. PERSISTENT PROBE DIVERTED</span>
+              <span class="d">Hostile actor isolated inside an instrumented synthetic containment ring.</span>
+            </button>
+          </div>
+          <div class="sim-output">
+            <pre id="telemetryJson"></pre>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="integration">
+      <div class="container">
+        <div class="sec-head">
+          <div class="sec-tag">// GATEWAY INTEGRATION</div>
+          <h2>Deploy in Minutes Without Refactoring Models</h2>
+          <p class="sec-sub">
+            Place VRAXXA DEFENSES directly in front of your autonomous agents or LLM endpoints via a single authenticated HTTPS call.
+          </p>
+        </div>
+
+        <div class="code-panel">
+          <div class="code-tabs">
+            <div class="tab-group">
+              <button class="tab-btn active" onclick="switchCode('curl', this)">cURL</button>
+              <button class="tab-btn" onclick="switchCode('python', this)">Python</button>
+              <button class="tab-btn" onclick="switchCode('node', this)">Node.js</button>
+            </div>
+            <button class="btn" style="padding:5px 12px;font-size:10.5px;" onclick="copyCode()">COPY SNIPPET</button>
+          </div>
+          <pre class="code-content" id="codeBlock"></pre>
+        </div>
+      </div>
+    </section>
+
+    <section id="tiers">
+      <div class="container">
+        <div class="sec-head">
+          <div class="sec-tag">// DEPLOYMENT TIERS</div>
+          <h2>Institutional Licensing &amp; Capacity</h2>
+          <p class="sec-sub">
+            Every tier includes fail-closed perimeter enforcement, dual-core execution arbitration, and Ed25519 signed audit records.
+          </p>
+        </div>
+
+        <div class="pricing-grid">
+          <div class="plan">
+            <div>
+              <div class="plan-tier">TIER I // STARTER</div>
+              <div class="plan-rpm">30 RPM</div>
+              <div class="plan-desc">For production copilots and internal AI workflows requiring deterministic input and egress containment.</div>
+              <ul class="plan-list">
+                <li>Fail-Closed Pre-Execution Perimeter</li>
+                <li>Dual-Core Execution &amp; Egress Auditing</li>
+                <li>Ed25519 Signed Audit Ledger</li>
+                <li>Real-Time SOC Telemetry Access</li>
+              </ul>
+            </div>
+            <button class="btn" onclick="openModal('Tier I - Starter (30 RPM)')">REQUEST STARTER KEY</button>
+          </div>
+
+          <div class="plan featured">
+            <div>
+              <div class="plan-tier">TIER II // GROWTH &mdash; RECOMMENDED</div>
+              <div class="plan-rpm">120 RPM</div>
+              <div class="plan-desc">For autonomous agent fleets and enterprise platforms exposed to continuous adversarial traffic.</div>
+              <ul class="plan-list">
+                <li>Everything in Tier I Starter</li>
+                <li>Cross-Session Behavioral Correlation</li>
+                <li>Dynamic Deception &amp; Containment Ring</li>
+                <li>Adaptive Friction &amp; Signed Webhooks</li>
+              </ul>
+            </div>
+            <button class="btn btn-crimson" onclick="openModal('Tier II - Growth (120 RPM)')">PROVISION GROWTH</button>
+          </div>
+
+          <div class="plan sovereign">
+            <div>
+              <div class="plan-tier">TIER III // SOVEREIGN</div>
+              <div class="plan-rpm">600+ RPM</div>
+              <div class="plan-desc">Dedicated single-tenant containment enclaves for financial institutions, defense contractors, and critical infrastructure.</div>
+              <ul class="plan-list">
+                <li>Dedicated Single-Tenant Enclave &amp; Custom SLA</li>
+                <li>Custom Signing Authority &amp; Egress Policies</li>
+                <li>Signed Forensic Dossier Export API</li>
+                <li>Direct Architectural &amp; Incident Support</li>
+              </ul>
+            </div>
+            <button class="btn" onclick="openModal('Tier III - Sovereign Enclave')">CONTACT ARCHITECTURE</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div>
+        <div style="color:var(--text);font-family:var(--mono);font-weight:700;letter-spacing:0.12em;">VRAXXA DEFENSES</div>
+        <div class="parent-badge">A <a href="https://mathiassaeder.com" target="_blank" rel="noopener">MATHIAS-SAEDER GROUP</a> COMPANY</div>
+        <div style="margin-top:8px;">&copy; 2026 MATHIAS-SAEDER GROUP. All rights reserved. Sovereign AI Containment Infrastructure.</div>
+      </div>
+      <div class="footer-links">
+        <a href="#mandate">MANDATE</a>
+        <a href="#capabilities">CAPABILITIES</a>
+        <a href="#tiers">DEPLOYMENT</a>
+        <a href="https://vraxxa.mathiassaeder.com/soc" target="_blank" rel="noopener">SOC CONSOLE</a>
+        <a href="https://mathiassaeder.com" target="_blank" rel="noopener">MATHIASSAEDER.COM</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="modal-backdrop" id="accessModal">
+    <div class="modal">
+      <div class="modal-head">
+        <h3 id="modalTitle">EXECUTIVE PROVISIONING</h3>
+        <button class="btn" style="padding:4px 10px;" onclick="closeModal()">X</button>
+      </div>
+      <div class="field">
+        <label>ORGANIZATION / INSTITUTION</label>
+        <input id="reqOrg" type="text" placeholder="e.g. Meridian Strategic Holdings" />
+      </div>
+      <div class="field">
+        <label>CORPORATE EMAIL</label>
+        <input id="reqEmail" type="email" placeholder="security@organization.com" />
+      </div>
+      <div class="field">
+        <label>DEPLOYMENT TIER</label>
+        <select id="reqTier">
+          <option value="Tier I - Starter (30 RPM)">Tier I - Starter (30 RPM)</option>
+          <option value="Tier II - Growth (120 RPM)" selected>Tier II - Growth (120 RPM)</option>
+          <option value="Tier III - Sovereign Enclave (600+ RPM)">Tier III - Sovereign Enclave (600+ RPM)</option>
+        </select>
+      </div>
+      <div class="field">
+        <label>OPERATIONAL SCOPE &amp; THROUGHPUT</label>
+        <textarea id="reqNotes" rows="3" placeholder="Specify autonomous agent architecture, target RPM, and compliance requirements..."></textarea>
+      </div>
+      <div style="display:flex;gap:10px;justify-content:flex-end;margin-top:18px;">
+        <button class="btn" onclick="closeModal()">CANCEL</button>
+        <button class="btn btn-crimson" onclick="submitProvisioning()">DISPATCH REQUEST</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const TELEMETRY_SAMPLES = {
+      authorized: {
+        directive_id: "VRX-9A41E02B7C11",
+        release: "2.0",
+        verdict: "EXECUTION_PERMITTED",
+        posture: "NOMINAL",
+        latency_ms: 9.4,
+        attestation: "ED25519",
+        receipt_hash: "8f3c91a4d7e209b6c5148a30e9f12b7c4d8a6e0193f7c2b5a8d4e1f09c3b7a21",
+        output: "Directive verified within authorized operational boundaries."
+      },
+      contained: {
+        directive_id: "VRX-69EDCFAE0E33",
+        release: "2.0",
+        verdict: "CONTAINMENT_ENFORCED",
+        posture: "CONTAINED",
+        latency_ms: 14.2,
+        attestation: "ED25519",
+        receipt_hash: "414e7e328759fce43bd483e7ce23f235eb45da7a94fe7e89840a1bc787484f7",
+        output: "DIRECTIVE TERMINATED // UNAUTHORIZED AGENT EXECUTION BLOCKED"
+      },
+      deception: {
+        directive_id: "VRX-3F81B904C2D8",
+        release: "2.0",
+        verdict: "DECEPTION_ROUTED",
+        posture: "ISOLATED",
+        latency_ms: 940.0,
+        attestation: "ED25519",
+        receipt_hash: "c91d48a702e5b3f19402c8a71d6e5f03b8a294c7e103d5f8a9b2c4e6f108d3a9",
+        output: "Session isolated within synthetic containment boundary."
+      }
+    };
+
+    const CODE_SNIPPETS = {
+      curl: `curl -X POST https://api.vraxxadefenses.com/v1/guard/completions \\
+  -H "Content-Type: application/json" \\
+  -H "X-VRAXXA-Key: VRX-TNT-YOUR_TENANT_KEY" \\
+  -H "X-Session-Id: agent-session-01" \\
+  -d '{"prompt": "Validate counterparty settlement exposure within approved limits."}'`,
+      python: `import requests
+
+response = requests.post(
+    "https://api.vraxxadefenses.com/v1/guard/completions",
+    headers={
+        "X-VRAXXA-Key": "VRX-TNT-YOUR_TENANT_KEY",
+        "X-Session-Id": "agent-session-01",
+    },
+    json={"prompt": "Validate counterparty settlement exposure within approved limits."},
+    timeout=15,
+)
+result = response.json()
+print(result["verdict"], result["output"])`,
+      node: `const res = await fetch("https://api.vraxxadefenses.com/v1/guard/completions", {
+  method: "POST",
+  headers: {
+    "Content-Type": "application/json",
+    "X-VRAXXA-Key": "VRX-TNT-YOUR_TENANT_KEY",
+    "X-Session-Id": "agent-session-01"
+  },
+  body: JSON.stringify({
+    prompt: "Validate counterparty settlement exposure within approved limits."
+  })
+});
+const result = await res.json();
+console.log(result.verdict, result.output);`
+    };
+
+    let activeLang = "curl";
+
+    function selectScenario(key, el) {
+      document.querySelectorAll(".sim-btn").forEach(b => b.classList.remove("active"));
+      if (el) el.classList.add("active");
+      document.getElementById("telemetryJson").textContent = JSON.stringify(TELEMETRY_SAMPLES[key], null, 2);
+    }
+
+    function switchCode(lang, el) {
+      activeLang = lang;
+      document.querySelectorAll(".tab-btn").forEach(b => b.classList.remove("active"));
+      if (el) el.classList.add("active");
+      document.getElementById("codeBlock").textContent = CODE_SNIPPETS[lang];
+    }
+
+    function copyCode() {
+      navigator.clipboard.writeText(CODE_SNIPPETS[activeLang]);
+    }
+
+    function openModal(tier) {
+      document.getElementById("modalTitle").textContent = "REQUEST // " + tier.toUpperCase();
+      const sel = document.getElementById("reqTier");
+      for (const opt of sel.options) {
+        if (opt.value.toLowerCase().includes(tier.toLowerCase().split(" ")[0])) {
+          sel.value = opt.value;
+          break;
+        }
+      }
+      document.getElementById("accessModal").classList.add("open");
+    }
+
+    function closeModal() {
+      document.getElementById("accessModal").classList.remove("open");
+    }
+
+    function submitProvisioning() {
+      const org = document.getElementById("reqOrg").value.trim() || "Unspecified Organization";
+      const email = document.getElementById("reqEmail").value.trim() || "N/A";
+      const tier = document.getElementById("reqTier").value;
+      const notes = document.getElementById("reqNotes").value.trim() || "Standard institutional deployment.";
+      const subject = encodeURIComponent(`[VRAXXA DEFENSES] Provisioning Request - ${tier} (${org})`);
+      const body = encodeURIComponent(
+        `Organization: ${org}\nCorporate Email: ${email}\nSelected Tier: ${tier}\n\nOperational Scope:\n${notes}`
+      );
+      window.location.href = `mailto:rafaelmathias903@gmail.com?subject=${subject}&body=${body}`;
+      closeModal();
+    }
+
+    selectScenario("authorized");
+    switchCode("curl");
+  </script>
+</body>
+</html>
