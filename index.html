@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>VRAXXA DEFENSES // Sovereign Containment for Autonomous AI</title>
-  <meta name="description" content="VRAXXA DEFENSES specializes in deterministic, fail-closed containment of rogue and malicious autonomous AI agents. A MATHIAS-SAEDER GROUP company." />
+  <meta name="description" content="VRAXXA DEFENSES specializes in deterministic, fail-closed containment of rogue and malicious autonomous AI agents." />
   <meta name="robots" content="index, follow" />
   <link rel="canonical" href="https://vraxxadefenses.com/" />
   <meta property="og:type" content="website" />
@@ -14,21 +14,19 @@
   <meta property="og:site_name" content="VRAXXA DEFENSES" />
   <style>
     :root {
-      --bg: #030305;
-      --bg-elevated: #08080c;
-      --panel: #0c0c12;
-      --panel-hover: #12121a;
-      --border: #1a1a24;
-      --border-strong: #2a2a38;
+      --bg: #020203;
+      --bg-surface: #070709;
+      --panel: #0b0b0e;
+      --panel-raised: #101015;
+      --border: #191920;
+      --border-heavy: #272730;
       --crimson: #dc2626;
       --crimson-bright: #ef4444;
-      --crimson-dark: #7f1d1d;
-      --crimson-glow: rgba(220, 38, 38, 0.14);
-      --gold: #c59b27;
-      --gold-dim: rgba(197, 155, 39, 0.12);
+      --crimson-deep: #7f1d1d;
+      --crimson-tint: rgba(220, 38, 38, 0.12);
       --text: #f8fafc;
-      --text-dim: #a1a1aa;
-      --muted: #71717a;
+      --text-secondary: #a1a1aa;
+      --text-muted: #6e6e77;
       --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
       --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
     }
@@ -39,212 +37,219 @@
       background: var(--bg);
       color: var(--text);
       font-family: var(--sans);
-      line-height: 1.62;
+      line-height: 1.6;
       -webkit-font-smoothing: antialiased;
-      background-image:
-        radial-gradient(circle at 86% 6%, rgba(220, 38, 38, 0.08), transparent 36%),
-        radial-gradient(circle at 12% 28%, rgba(197, 155, 39, 0.035), transparent 40%);
+      overflow-x: hidden;
     }
 
     a { color: inherit; text-decoration: none; }
-    .container { max-width: 1240px; margin: 0 auto; padding: 0 24px; }
+    .container { max-width: 1360px; margin: 0 auto; padding: 0 32px; }
 
-    /* Navigation */
+    /* Top Command Bar */
     header {
       position: sticky;
       top: 0;
       z-index: 50;
-      background: rgba(3, 3, 5, 0.92);
-      backdrop-filter: blur(14px);
-      border-bottom: 1px solid var(--border);
+      background: rgba(2, 2, 3, 0.94);
+      backdrop-filter: blur(16px);
+      border-bottom: 1px solid var(--border-heavy);
     }
     .nav-inner {
       display: flex;
       align-items: center;
       justify-content: space-between;
-      height: 72px;
-      gap: 16px;
+      height: 88px;
+      gap: 24px;
     }
     .brand {
       display: flex;
       align-items: center;
-      gap: 13px;
-      font-family: var(--mono);
-      font-weight: 700;
-      letter-spacing: 0.11em;
-      font-size: 14px;
-      color: var(--text);
+      gap: 18px;
     }
-    .brand-sub {
-      display: block;
-      font-size: 9.5px;
-      font-weight: 600;
-      color: var(--gold);
-      letter-spacing: 0.16em;
-      margin-top: 2px;
+    .brand-title {
+      font-family: var(--mono);
+      font-size: clamp(20px, 2.1vw, 26px);
+      font-weight: 800;
+      letter-spacing: 0.18em;
+      color: var(--text);
+      line-height: 1;
+    }
+    .brand-title span {
+      color: var(--crimson);
     }
     .nav-links {
       display: flex;
       align-items: center;
-      gap: 28px;
+      gap: 32px;
       font-family: var(--mono);
-      font-size: 11.5px;
-      letter-spacing: 0.08em;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.12em;
       text-transform: uppercase;
-      color: var(--text-dim);
+      color: var(--text-secondary);
     }
-    .nav-links a:hover { color: var(--text); }
-    .nav-actions { display: flex; align-items: center; gap: 10px; }
+    .nav-links a:hover { color: var(--crimson-bright); }
+    .nav-actions { display: flex; align-items: center; gap: 12px; }
 
     .btn {
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      gap: 8px;
-      padding: 10px 18px;
+      gap: 10px;
+      padding: 13px 24px;
       font-family: var(--mono);
-      font-size: 11.5px;
-      font-weight: 600;
-      letter-spacing: 0.08em;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.12em;
       text-transform: uppercase;
-      border: 1px solid var(--border-strong);
+      border: 1px solid var(--border-heavy);
       background: var(--panel);
       color: var(--text);
       cursor: pointer;
       transition: all 0.16s ease;
     }
-    .btn:hover { border-color: var(--text-dim); background: var(--panel-hover); }
+    .btn:hover {
+      border-color: var(--text-secondary);
+      background: var(--panel-raised);
+    }
     .btn-crimson {
       border-color: var(--crimson);
-      background: var(--crimson-glow);
-      color: var(--text);
-    }
-    .btn-crimson:hover {
       background: var(--crimson);
       color: #ffffff;
     }
-
-    /* Hero */
-    .hero {
-      padding: 92px 0 74px;
-      border-bottom: 1px solid var(--border);
-      position: relative;
+    .btn-crimson:hover {
+      background: #b91c1c;
+      border-color: #b91c1c;
     }
-    .hero-grid {
-      display: grid;
-      grid-template-columns: 1.15fr 0.85fr;
-      gap: 48px;
+
+    /* Monumental Hero with Sentinel Optical Backdrop */
+    .hero {
+      position: relative;
+      padding: 104px 0 92px;
+      border-bottom: 1px solid var(--border-heavy);
+      background:
+        linear-gradient(to right, rgba(2, 2, 3, 0.96) 44%, rgba(2, 2, 3, 0.72) 100%),
+        repeating-linear-gradient(0deg, rgba(255,255,255,0.015) 0px, rgba(255,255,255,0.015) 1px, transparent 1px, transparent 48px),
+        repeating-linear-gradient(90deg, rgba(255,255,255,0.015) 0px, rgba(255,255,255,0.015) 1px, transparent 1px, transparent 48px);
+    }
+    .sentinel-backdrop {
+      position: absolute;
+      right: 4%;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 540px;
+      height: 540px;
+      pointer-events: none;
+      display: flex;
       align-items: center;
+      justify-content: center;
+      opacity: 0.92;
+    }
+    .sentinel-iris {
+      position: absolute;
+      width: 440px;
+      height: 440px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(220, 38, 38, 0.24) 0%, rgba(127, 29, 29, 0.08) 45%, transparent 72%);
+      border: 1px solid rgba(220, 38, 38, 0.22);
+      box-shadow: 0 0 120px rgba(220, 38, 38, 0.18);
+    }
+    .sentinel-ring {
+      position: absolute;
+      width: 340px;
+      height: 340px;
+      border-radius: 50%;
+      border: 1px dashed rgba(220, 38, 38, 0.28);
+    }
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      max-width: 820px;
     }
     .eyebrow {
       display: inline-flex;
       align-items: center;
-      gap: 9px;
+      gap: 10px;
       font-family: var(--mono);
-      font-size: 11px;
-      letter-spacing: 0.14em;
+      font-size: 11.5px;
+      font-weight: 700;
+      letter-spacing: 0.16em;
       text-transform: uppercase;
       color: var(--crimson-bright);
-      background: var(--crimson-glow);
-      border: 1px solid rgba(220, 38, 38, 0.35);
-      padding: 6px 12px;
-      margin-bottom: 24px;
+      border-left: 3px solid var(--crimson);
+      background: var(--crimson-tint);
+      padding: 8px 16px;
+      margin-bottom: 28px;
     }
-    .eyebrow .pulse {
-      width: 6px;
-      height: 6px;
+    .eyebrow .dot {
+      width: 7px;
+      height: 7px;
       background: var(--crimson-bright);
+      box-shadow: 0 0 10px var(--crimson-bright);
     }
     h1 {
-      font-size: clamp(36px, 4.6vw, 56px);
-      line-height: 1.06;
-      font-weight: 700;
-      letter-spacing: -0.03em;
+      font-size: clamp(42px, 5.4vw, 72px);
+      line-height: 1.02;
+      font-weight: 800;
+      letter-spacing: -0.035em;
+      text-transform: uppercase;
       color: var(--text);
-      margin-bottom: 22px;
+      margin-bottom: 26px;
+    }
+    h1 span {
+      color: var(--crimson);
     }
     .hero-desc {
-      font-size: 16.5px;
-      color: var(--text-dim);
-      max-width: 610px;
-      margin-bottom: 34px;
+      font-size: 18px;
+      color: var(--text-secondary);
+      max-width: 680px;
+      margin-bottom: 40px;
+      line-height: 1.65;
     }
-    .hero-cta { display: flex; flex-wrap: wrap; gap: 14px; margin-bottom: 42px; }
-    .spec-strip {
+    .hero-cta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      margin-bottom: 56px;
+    }
+    .hero-cta .btn {
+      padding: 16px 30px;
+      font-size: 12.5px;
+    }
+
+    .metrics-bar {
       display: grid;
       grid-template-columns: repeat(4, 1fr);
-      gap: 16px;
-      padding-top: 24px;
-      border-top: 1px solid var(--border);
+      border: 1px solid var(--border-heavy);
+      background: rgba(7, 7, 9, 0.9);
     }
-    .spec-item .k {
-      font-family: var(--mono);
-      font-size: 10px;
-      text-transform: uppercase;
-      letter-spacing: 0.1em;
-      color: var(--muted);
+    .metric-cell {
+      padding: 22px 24px;
+      border-right: 1px solid var(--border-heavy);
     }
-    .spec-item .v {
-      font-family: var(--mono);
-      font-size: 15px;
-      font-weight: 700;
-      color: var(--text);
-      margin-top: 4px;
-    }
-    .spec-item .v.gold { color: var(--gold); }
-    .spec-item .v.crimson { color: var(--crimson-bright); }
-
-    /* Monolith Stack Visual */
-    .monolith {
-      background: var(--panel);
-      border: 1px solid var(--border-strong);
-      border-top: 2px solid var(--crimson);
-      box-shadow: 0 28px 70px rgba(0, 0, 0, 0.75);
-    }
-    .monolith-bar {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      padding: 11px 16px;
-      background: var(--bg-elevated);
-      border-bottom: 1px solid var(--border);
+    .metric-cell:last-child { border-right: none; }
+    .metric-k {
       font-family: var(--mono);
       font-size: 10.5px;
-      letter-spacing: 0.08em;
-      color: var(--muted);
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      margin-bottom: 6px;
     }
-    .monolith-body {
-      padding: 20px;
+    .metric-v {
       font-family: var(--mono);
-      display: flex;
-      flex-direction: column;
-      gap: 12px;
+      font-size: 20px;
+      font-weight: 800;
+      color: var(--text);
+      letter-spacing: 0.04em;
     }
-    .layer {
-      border: 1px solid var(--border);
-      border-left: 2px solid var(--border-strong);
-      background: var(--bg);
-      padding: 13px 15px;
-      transition: border-color 0.16s ease;
-    }
-    .layer:hover { border-left-color: var(--crimson); }
-    .layer-head {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      font-size: 11px;
-      margin-bottom: 5px;
-    }
-    .layer-title { color: var(--text); font-weight: 700; letter-spacing: 0.06em; }
-    .layer-status { color: var(--crimson-bright); font-size: 10px; letter-spacing: 0.08em; }
-    .layer-status.gold { color: var(--gold); }
-    .layer-desc { color: var(--text-dim); font-size: 11.5px; font-family: var(--sans); }
+    .metric-v.crimson { color: var(--crimson-bright); }
 
-    /* Governance Bar */
-    .gov-bar {
-      background: var(--bg-elevated);
-      border-bottom: 1px solid var(--border);
-      padding: 18px 0;
+    /* Governance Strip */
+    .gov-strip {
+      background: var(--bg-surface);
+      border-bottom: 1px solid var(--border-heavy);
+      padding: 20px 0;
     }
     .gov-inner {
       display: flex;
@@ -254,312 +259,383 @@
       gap: 16px;
       font-family: var(--mono);
       font-size: 11px;
-      letter-spacing: 0.09em;
-      color: var(--muted);
+      letter-spacing: 0.12em;
+      color: var(--text-muted);
     }
-    .gov-items {
+    .gov-list {
       display: flex;
       flex-wrap: wrap;
-      gap: 24px;
-      color: var(--text-dim);
+      gap: 28px;
+      color: var(--text-secondary);
+      font-weight: 600;
     }
-    .gov-items span::before {
+    .gov-list span::before {
       content: "▪ ";
       color: var(--crimson);
     }
 
-    /* Sections */
-    section { padding: 86px 0; border-bottom: 1px solid var(--border); }
-    .sec-head { max-width: 760px; margin-bottom: 48px; }
+    /* Section Architecture */
+    section {
+      padding: 96px 0;
+      border-bottom: 1px solid var(--border-heavy);
+    }
+    .sec-head {
+      max-width: 820px;
+      margin-bottom: 54px;
+    }
     .sec-tag {
       font-family: var(--mono);
-      font-size: 11px;
-      letter-spacing: 0.14em;
+      font-size: 11.5px;
+      font-weight: 700;
+      letter-spacing: 0.18em;
       text-transform: uppercase;
       color: var(--crimson-bright);
-      margin-bottom: 10px;
+      margin-bottom: 12px;
     }
     h2 {
-      font-size: clamp(28px, 3.2vw, 38px);
-      line-height: 1.15;
+      font-size: clamp(30px, 3.6vw, 46px);
+      line-height: 1.1;
+      font-weight: 800;
       letter-spacing: -0.025em;
-      margin-bottom: 14px;
+      text-transform: uppercase;
+      margin-bottom: 16px;
     }
-    .sec-sub { color: var(--text-dim); font-size: 15.5px; }
+    .sec-sub {
+      color: var(--text-secondary);
+      font-size: 16.5px;
+    }
 
-    /* Institutional Mandate (About) */
+    /* Mandate Split */
     .mandate-grid {
       display: grid;
-      grid-template-columns: 1.2fr 0.8fr;
-      gap: 32px;
-      align-items: stretch;
+      grid-template-columns: 1.25fr 0.75fr;
+      gap: 28px;
     }
-    .mandate-prose {
+    .mandate-box {
       background: var(--panel);
-      border: 1px solid var(--border);
-      padding: 34px;
+      border: 1px solid var(--border-heavy);
+      border-left: 4px solid var(--crimson);
+      padding: 40px;
       display: flex;
       flex-direction: column;
-      justify-content: space-between;
-      gap: 20px;
-    }
-    .mandate-prose p {
-      color: var(--text-dim);
-      font-size: 15px;
-    }
-    .mandate-prose strong { color: var(--text); font-weight: 600; }
-    .mandate-doctrine {
-      background: var(--bg-elevated);
-      border: 1px solid var(--border-strong);
-      border-top: 2px solid var(--gold);
-      padding: 34px;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
       gap: 22px;
     }
-    .doctrine-label {
-      font-family: var(--mono);
-      font-size: 10.5px;
-      letter-spacing: 0.14em;
-      color: var(--gold);
-      text-transform: uppercase;
+    .mandate-box p {
+      font-size: 16px;
+      color: var(--text-secondary);
     }
-    .doctrine-quote {
-      font-size: 18px;
-      line-height: 1.45;
-      font-weight: 500;
+    .mandate-box strong {
       color: var(--text);
-      border-left: 2px solid var(--crimson);
-      padding-left: 16px;
+      font-weight: 700;
     }
-    .doctrine-meta {
+    .doctrine-box {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-heavy);
+      border-top: 4px solid var(--crimson);
+      padding: 40px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 24px;
+    }
+    .doctrine-tag {
       font-family: var(--mono);
       font-size: 11px;
-      color: var(--muted);
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      color: var(--crimson-bright);
+    }
+    .doctrine-quote {
+      font-size: 20px;
+      line-height: 1.45;
+      font-weight: 600;
+      color: var(--text);
+    }
+    .doctrine-foot {
+      font-family: var(--mono);
+      font-size: 11px;
+      letter-spacing: 0.1em;
+      color: var(--text-muted);
       border-top: 1px solid var(--border);
-      padding-top: 16px;
+      padding-top: 18px;
     }
 
-    /* Capabilities Grid */
+    /* Perimeter Layers + Capabilities */
     .cap-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
-      gap: 20px;
+      grid-template-columns: repeat(auto-fit, minmax(380px, 1fr));
+      gap: 24px;
     }
     .card {
       background: var(--panel);
-      border: 1px solid var(--border);
-      padding: 28px;
+      border: 1px solid var(--border-heavy);
+      padding: 34px;
+      position: relative;
       transition: border-color 0.16s ease, background 0.16s ease;
     }
     .card:hover {
-      border-color: var(--border-strong);
-      background: var(--panel-hover);
+      border-color: var(--crimson);
+      background: var(--panel-raised);
     }
     .card-num {
       font-family: var(--mono);
-      font-size: 10.5px;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.15em;
       color: var(--crimson-bright);
-      letter-spacing: 0.12em;
-      margin-bottom: 12px;
+      margin-bottom: 14px;
     }
-    .card h3 { font-size: 18px; margin-bottom: 10px; letter-spacing: -0.015em; color: var(--text); }
-    .card p { font-size: 14px; color: var(--text-dim); margin-bottom: 18px; }
-    .tag-row { display: flex; flex-wrap: wrap; gap: 7px; }
+    .card h3 {
+      font-size: 20px;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+      margin-bottom: 12px;
+      color: var(--text);
+    }
+    .card p {
+      font-size: 14.5px;
+      color: var(--text-secondary);
+      margin-bottom: 22px;
+    }
+    .chip-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
     .chip {
       font-family: var(--mono);
-      font-size: 10px;
-      letter-spacing: 0.05em;
-      padding: 4px 8px;
+      font-size: 10.5px;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      padding: 5px 10px;
       background: var(--bg);
-      border: 1px solid var(--border);
-      color: var(--text-dim);
+      border: 1px solid var(--border-heavy);
+      color: var(--text-secondary);
     }
 
     /* Telemetry Inspector */
-    .sim-box {
+    .sim-frame {
       background: var(--panel);
-      border: 1px solid var(--border-strong);
+      border: 1px solid var(--border-heavy);
+      border-top: 3px solid var(--crimson);
       display: grid;
-      grid-template-columns: 0.92fr 1.08fr;
+      grid-template-columns: 0.9fr 1.1fr;
     }
-    .sim-controls {
-      padding: 24px;
-      border-right: 1px solid var(--border);
+    .sim-list {
+      padding: 28px;
+      border-right: 1px solid var(--border-heavy);
       display: flex;
       flex-direction: column;
-      gap: 12px;
+      gap: 14px;
     }
     .sim-btn {
       text-align: left;
-      padding: 16px;
+      padding: 18px;
       background: var(--bg);
-      border: 1px solid var(--border);
-      border-left: 2px solid transparent;
+      border: 1px solid var(--border-heavy);
+      border-left: 3px solid transparent;
       color: var(--text);
       cursor: pointer;
       transition: all 0.15s ease;
     }
     .sim-btn:hover, .sim-btn.active {
-      border-color: var(--border-strong);
+      border-color: var(--border-heavy);
       border-left-color: var(--crimson);
-      background: var(--bg-elevated);
+      background: var(--panel-raised);
     }
     .sim-btn .t {
       font-family: var(--mono);
-      font-size: 11.5px;
-      font-weight: 700;
-      letter-spacing: 0.06em;
-      display: block;
-      margin-bottom: 5px;
-    }
-    .sim-btn .d { font-size: 12.5px; color: var(--text-dim); }
-    .sim-output {
-      padding: 26px;
-      background: #020204;
-      font-family: var(--mono);
       font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      display: block;
+      margin-bottom: 6px;
+    }
+    .sim-btn .d {
+      font-size: 13px;
+      color: var(--text-secondary);
+    }
+    .sim-screen {
+      padding: 30px;
+      background: #010102;
+      font-family: var(--mono);
+      font-size: 12.5px;
       overflow-x: auto;
     }
-    .sim-output pre { white-space: pre-wrap; word-break: break-word; color: #d4d4d8; }
-
-    /* API Integration */
-    .code-panel {
-      background: var(--panel);
-      border: 1px solid var(--border-strong);
+    .sim-screen pre {
+      white-space: pre-wrap;
+      word-break: break-word;
+      color: #e4e4e7;
     }
-    .code-tabs {
+
+    /* Integration Block */
+    .code-box {
+      background: var(--panel);
+      border: 1px solid var(--border-heavy);
+    }
+    .code-bar {
       display: flex;
       justify-content: space-between;
       align-items: center;
-      padding: 9px 16px;
-      background: var(--bg-elevated);
-      border-bottom: 1px solid var(--border);
+      padding: 10px 20px;
+      background: var(--bg-surface);
+      border-bottom: 1px solid var(--border-heavy);
     }
-    .tab-group { display: flex; gap: 6px; }
+    .tabs { display: flex; gap: 8px; }
     .tab-btn {
       font-family: var(--mono);
-      font-size: 11px;
-      letter-spacing: 0.06em;
-      padding: 6px 12px;
+      font-size: 11.5px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      padding: 7px 14px;
       background: transparent;
       border: 1px solid transparent;
-      color: var(--muted);
+      color: var(--text-muted);
       cursor: pointer;
     }
     .tab-btn.active {
       color: var(--text);
-      border-color: var(--border-strong);
+      border-color: var(--border-heavy);
       border-bottom-color: var(--crimson);
       background: var(--bg);
     }
-    .code-content {
-      padding: 22px;
+    .code-body {
+      padding: 26px;
+      background: #010102;
       font-family: var(--mono);
-      font-size: 12.5px;
+      font-size: 13px;
       color: #e4e4e7;
       overflow-x: auto;
-      background: #020204;
     }
 
     /* Deployment Tiers */
-    .pricing-grid {
+    .tiers-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
-      gap: 22px;
+      grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+      gap: 24px;
     }
-    .plan {
+    .tier {
       background: var(--panel);
-      border: 1px solid var(--border);
-      padding: 32px;
+      border: 1px solid var(--border-heavy);
+      padding: 38px;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
-      gap: 28px;
+      gap: 32px;
     }
-    .plan.featured {
+    .tier.featured {
       border-color: var(--crimson);
-      box-shadow: inset 0 1px 0 0 var(--crimson);
+      border-top: 4px solid var(--crimson);
+      background: var(--panel-raised);
     }
-    .plan.sovereign {
-      border-top: 2px solid var(--gold);
-    }
-    .plan-tier {
+    .tier-label {
       font-family: var(--mono);
-      font-size: 11px;
-      text-transform: uppercase;
-      letter-spacing: 0.14em;
-      color: var(--muted);
-    }
-    .plan.featured .plan-tier { color: var(--crimson-bright); }
-    .plan.sovereign .plan-tier { color: var(--gold); }
-    .plan-rpm {
-      font-family: var(--mono);
-      font-size: 28px;
+      font-size: 11.5px;
       font-weight: 700;
-      margin: 10px 0 8px;
-      color: var(--text);
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--text-muted);
     }
-    .plan-desc { font-size: 13.5px; color: var(--text-dim); margin-bottom: 20px; }
-    .plan-list {
+    .tier.featured .tier-label { color: var(--crimson-bright); }
+    .tier-rpm {
+      font-family: var(--mono);
+      font-size: 34px;
+      font-weight: 800;
+      color: var(--text);
+      margin: 12px 0 10px;
+    }
+    .tier-desc {
+      font-size: 14px;
+      color: var(--text-secondary);
+      margin-bottom: 24px;
+    }
+    .tier-list {
       list-style: none;
       display: flex;
       flex-direction: column;
-      gap: 11px;
-      font-size: 13.5px;
-      color: var(--text-dim);
-      border-top: 1px solid var(--border);
-      padding-top: 18px;
+      gap: 13px;
+      font-size: 14px;
+      color: var(--text-secondary);
+      border-top: 1px solid var(--border-heavy);
+      padding-top: 22px;
     }
-    .plan-list li::before {
+    .tier-list li::before {
       content: "▪ ";
       color: var(--crimson);
-      margin-right: 6px;
-    }
-    .plan.sovereign .plan-list li::before {
-      color: var(--gold);
+      margin-right: 8px;
     }
 
-    /* Footer */
+    /* Footer with Discreet Mathias-Saeder Group Shield */
     footer {
-      padding: 52px 0;
-      background: #020203;
+      padding: 56px 0 48px;
+      background: #010102;
+      color: var(--text-muted);
       font-size: 12px;
-      color: var(--muted);
     }
-    .footer-inner {
+    .footer-top {
       display: flex;
       flex-wrap: wrap;
       justify-content: space-between;
-      align-items: flex-end;
+      align-items: center;
       gap: 24px;
+      padding-bottom: 32px;
+      border-bottom: 1px solid var(--border);
     }
-    .parent-badge {
-      display: inline-block;
-      margin-top: 8px;
+    .footer-brand {
+      display: flex;
+      align-items: center;
+      gap: 14px;
       font-family: var(--mono);
-      font-size: 10.5px;
+      font-size: 16px;
+      font-weight: 800;
       letter-spacing: 0.16em;
-      text-transform: uppercase;
-      color: var(--gold);
+      color: var(--text);
     }
-    .parent-badge a:hover { text-decoration: underline; }
-    .footer-links {
+    .footer-nav {
       display: flex;
       flex-wrap: wrap;
-      gap: 22px;
+      gap: 26px;
       font-family: var(--mono);
       font-size: 11px;
-      letter-spacing: 0.08em;
+      letter-spacing: 0.12em;
     }
-    .footer-links a:hover { color: var(--text); }
+    .footer-nav a:hover { color: var(--crimson-bright); }
+    .footer-bottom {
+      padding-top: 26px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+    }
+    .parent-holding {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      opacity: 0.78;
+      transition: opacity 0.16s ease;
+    }
+    .parent-holding:hover { opacity: 1; }
+    .parent-holding-text {
+      font-family: var(--mono);
+      font-size: 10px;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--text-secondary);
+      line-height: 1.4;
+    }
+    .parent-holding-text span {
+      display: block;
+      font-size: 8.5px;
+      color: var(--text-muted);
+      letter-spacing: 0.2em;
+    }
 
     /* Modal */
     .modal-backdrop {
       position: fixed;
       inset: 0;
-      background: rgba(2, 2, 4, 0.86);
+      background: rgba(0, 0, 0, 0.88);
       display: none;
       align-items: center;
       justify-content: center;
@@ -569,48 +645,56 @@
     .modal-backdrop.open { display: flex; }
     .modal {
       background: var(--panel);
-      border: 1px solid var(--border-strong);
-      border-top: 2px solid var(--crimson);
-      max-width: 500px;
+      border: 1px solid var(--border-heavy);
+      border-top: 3px solid var(--crimson);
+      max-width: 520px;
       width: 100%;
-      padding: 30px;
+      padding: 34px;
     }
     .modal-head {
       display: flex;
       justify-content: space-between;
       align-items: center;
-      margin-bottom: 18px;
+      margin-bottom: 22px;
     }
     .modal-head h3 {
       font-family: var(--mono);
       font-size: 13px;
-      letter-spacing: 0.1em;
+      letter-spacing: 0.12em;
       color: var(--crimson-bright);
     }
-    .field { display: flex; flex-direction: column; gap: 6px; margin-bottom: 14px; }
+    .field {
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+      margin-bottom: 16px;
+    }
     .field label {
       font-family: var(--mono);
       font-size: 10.5px;
-      letter-spacing: 0.08em;
-      color: var(--text-dim);
+      letter-spacing: 0.1em;
+      color: var(--text-secondary);
     }
     .field input, .field select, .field textarea {
       background: var(--bg);
-      border: 1px solid var(--border-strong);
+      border: 1px solid var(--border-heavy);
       color: var(--text);
-      padding: 10px 12px;
+      padding: 12px 14px;
       font-family: var(--mono);
-      font-size: 12px;
+      font-size: 12.5px;
       outline: none;
     }
     .field input:focus, .field select:focus, .field textarea:focus {
       border-color: var(--crimson);
     }
 
-    @media (max-width: 960px) {
-      .hero-grid, .mandate-grid, .sim-box { grid-template-columns: 1fr; }
-      .sim-controls { border-right: none; border-bottom: 1px solid var(--border); }
-      .spec-strip { grid-template-columns: repeat(2, 1fr); }
+    @media (max-width: 1040px) {
+      .sentinel-backdrop { opacity: 0.28; right: -10%; }
+      .mandate-grid, .sim-frame { grid-template-columns: 1fr; }
+      .sim-list { border-right: none; border-bottom: 1px solid var(--border-heavy); }
+      .metrics-bar { grid-template-columns: repeat(2, 1fr); }
+      .metric-cell:nth-child(2) { border-right: none; }
+      .metric-cell:nth-child(1), .metric-cell:nth-child(2) { border-bottom: 1px solid var(--border-heavy); }
       .nav-links { display: none; }
     }
   </style>
@@ -620,16 +704,52 @@
   <header>
     <div class="container nav-inner">
       <a href="#" class="brand">
-        <svg width="30" height="30" viewBox="0 0 32 32" fill="none" aria-hidden="true">
-          <polygon points="16,1.5 29.5,9.2 29.5,22.8 16,30.5 2.5,22.8 2.5,9.2" stroke="#dc2626" stroke-width="1.8" fill="#07070b"/>
-          <polyline points="9.5,11.5 16,23 22.5,11.5" stroke="#f8fafc" stroke-width="2.2" fill="none"/>
-          <polygon points="16,7.5 18.2,10.5 16,13.5 13.8,10.5" fill="#c59b27"/>
+        <!-- Official VRAXXA Crimson Thorn-Lattice Sigil -->
+        <svg width="52" height="52" viewBox="0 0 200 200" fill="none" aria-hidden="true">
+          <defs>
+            <linearGradient id="vrxCrimson" x1="20" y1="20" x2="180" y2="180" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#ef4444"/>
+              <stop offset="50%" stop-color="#b91c1c"/>
+              <stop offset="100%" stop-color="#7f1d1d"/>
+            </linearGradient>
+            <clipPath id="vrxStarClip">
+              <polygon points="100,12 126,38 162,38 162,74 188,100 162,126 162,162 126,162 100,188 74,162 38,162 38,126 12,100 38,74 38,38 74,38"/>
+            </clipPath>
+          </defs>
+          <!-- Outer 8-point barbed silhouette -->
+          <polygon points="100,10 127,37 163,37 163,73 190,100 163,127 163,163 127,163 100,190 73,163 37,163 37,127 10,100 37,73 37,37 73,37" fill="#090304" stroke="url(#vrxCrimson)" stroke-width="6"/>
+          <!-- Woven internal lattice bars -->
+          <g clip-path="url(#vrxStarClip)" stroke="url(#vrxCrimson)" stroke-width="5.5">
+            <line x1="20" y1="150" x2="150" y2="20"/>
+            <line x1="50" y1="180" x2="180" y2="50"/>
+            <line x1="50" y1="20" x2="180" y2="150"/>
+            <line x1="20" y1="50" x2="150" y2="180"/>
+            <rect x="38" y="38" width="124" height="124" fill="none"/>
+            <polygon points="100,12 188,100 100,188 12,100" fill="none"/>
+          </g>
+          <!-- Perimeter thorns -->
+          <g fill="url(#vrxCrimson)">
+            <polygon points="100,2 95,14 105,14"/>
+            <polygon points="100,198 95,186 105,186"/>
+            <polygon points="2,100 14,95 14,105"/>
+            <polygon points="198,100 186,95 186,105"/>
+            <polygon points="31,31 43,35 35,43"/>
+            <polygon points="169,31 157,35 165,43"/>
+            <polygon points="169,169 157,165 165,157"/>
+            <polygon points="31,169 43,165 35,157"/>
+            <polygon points="55,37 59,28 64,37"/>
+            <polygon points="136,37 141,28 145,37"/>
+            <polygon points="55,163 59,172 64,163"/>
+            <polygon points="136,163 141,172 145,163"/>
+            <polygon points="37,55 28,59 37,64"/>
+            <polygon points="37,136 28,141 37,145"/>
+            <polygon points="163,55 172,59 163,64"/>
+            <polygon points="163,136 172,141 163,145"/>
+          </g>
         </svg>
-        <div>
-          VRAXXA DEFENSES
-          <span class="brand-sub">A MATHIAS-SAEDER GROUP COMPANY</span>
-        </div>
+        <div class="brand-title">VRAXXA <span>DEFENSES</span></div>
       </a>
+
       <nav class="nav-links">
         <a href="#mandate">Mandate</a>
         <a href="#capabilities">Capabilities</a>
@@ -637,6 +757,7 @@
         <a href="#integration">Integration</a>
         <a href="#tiers">Deployment</a>
       </nav>
+
       <div class="nav-actions">
         <a href="https://vraxxa.mathiassaeder.com/soc" target="_blank" rel="noopener" class="btn">SOC CONSOLE</a>
         <button class="btn btn-crimson" onclick="openModal('Sovereign Briefing')">REQUEST BRIEFING</button>
@@ -646,83 +767,84 @@
 
   <main>
     <section class="hero">
-      <div class="container hero-grid">
-        <div>
+      <!-- Monumental Crimson Sentinel Sigil Backdrop -->
+      <div class="sentinel-backdrop" aria-hidden="true">
+        <div class="sentinel-iris"></div>
+        <div class="sentinel-ring"></div>
+        <svg width="460" height="460" viewBox="0 0 200 200" fill="none" style="opacity:0.42;">
+          <defs>
+            <linearGradient id="heroSigilGrad" x1="15" y1="15" x2="185" y2="185" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#ef4444"/>
+              <stop offset="55%" stop-color="#991b1b"/>
+              <stop offset="100%" stop-color="#450a0a"/>
+            </linearGradient>
+            <clipPath id="heroStarClip">
+              <polygon points="100,12 126,38 162,38 162,74 188,100 162,126 162,162 126,162 100,188 74,162 38,162 38,126 12,100 38,74 38,38 74,38"/>
+            </clipPath>
+          </defs>
+          <polygon points="100,10 127,37 163,37 163,73 190,100 163,127 163,163 127,163 100,190 73,163 37,163 37,127 10,100 37,73 37,37 73,37" fill="#050202" stroke="url(#heroSigilGrad)" stroke-width="5"/>
+          <g clip-path="url(#heroStarClip)" stroke="url(#heroSigilGrad)" stroke-width="4.5">
+            <line x1="20" y1="150" x2="150" y2="20"/>
+            <line x1="50" y1="180" x2="180" y2="50"/>
+            <line x1="50" y1="20" x2="180" y2="150"/>
+            <line x1="20" y1="50" x2="150" y2="180"/>
+            <rect x="38" y="38" width="124" height="124" fill="none"/>
+            <polygon points="100,12 188,100 100,188 12,100" fill="none"/>
+          </g>
+          <g fill="url(#heroSigilGrad)">
+            <polygon points="100,2 95,14 105,14"/>
+            <polygon points="100,198 95,186 105,186"/>
+            <polygon points="2,100 14,95 14,105"/>
+            <polygon points="198,100 186,95 186,105"/>
+            <polygon points="31,31 43,35 35,43"/>
+            <polygon points="169,31 157,35 165,43"/>
+            <polygon points="169,169 157,165 165,157"/>
+            <polygon points="31,169 43,165 35,157"/>
+          </g>
+        </svg>
+      </div>
+
+      <div class="container">
+        <div class="hero-content">
           <div class="eyebrow">
-            <span class="pulse"></span>
+            <span class="dot"></span>
             SOVEREIGN CONTAINMENT RUNTIME // RELEASE 2.0
           </div>
-          <h1>Deterministic Containment for Rogue &amp; Autonomous AI.</h1>
+          <h1>Deterministic Containment for <span>Rogue AI</span>.</h1>
           <p class="hero-desc">
-            VRAXXA DEFENSES specializes in neutralizing malicious, hijacked, and misaligned autonomous AI agents before unauthorized execution occurs. Built as a fail-closed perimeter for institutional infrastructure, our runtime enforces absolute operational boundaries where probabilistic guardrails fail.
+            VRAXXA DEFENSES specializes in neutralizing malicious, hijacked, and misaligned autonomous AI agents before unauthorized execution occurs. Built as an uncompromising, fail-closed perimeter for critical enterprise infrastructure.
           </p>
           <div class="hero-cta">
             <button class="btn btn-crimson" onclick="openModal('Enterprise Provisioning')">PROVISION ACCESS KEY</button>
             <a href="#mandate" class="btn">INSTITUTIONAL MANDATE</a>
           </div>
-          <div class="spec-strip">
-            <div class="spec-item">
-              <div class="k">Boundary Overhead</div>
-              <div class="v">4 &ndash; 18 ms</div>
-            </div>
-            <div class="spec-item">
-              <div class="k">Defense Topologies</div>
-              <div class="v">10<sup>10</sup> States</div>
-            </div>
-            <div class="spec-item">
-              <div class="k">Failure Posture</div>
-              <div class="v crimson">FAIL-CLOSED</div>
-            </div>
-            <div class="spec-item">
-              <div class="k">Cryptographic Proof</div>
-              <div class="v gold">ED25519</div>
-            </div>
-          </div>
         </div>
 
-        <div class="monolith">
-          <div class="monolith-bar">
-            <span>VRAXXA // SOVEREIGN PERIMETER ARCHITECTURE</span>
-            <span style="color:var(--crimson-bright);">ACTIVE CONTAINMENT</span>
+        <div class="metrics-bar">
+          <div class="metric-cell">
+            <div class="metric-k">Boundary Overhead</div>
+            <div class="metric-v">4 &ndash; 18 ms</div>
           </div>
-          <div class="monolith-body">
-            <div class="layer">
-              <div class="layer-head">
-                <span class="layer-title">01. PRE-EXECUTION BOUNDARY INTERCEPTION</span>
-                <span class="layer-status">ZERO-TRUST</span>
-              </div>
-              <div class="layer-desc">Inspects and neutralizes adversarial directives, covert payloads, and unauthorized tool invocations before model or system execution.</div>
-            </div>
-            <div class="layer">
-              <div class="layer-head">
-                <span class="layer-title">02. CROSS-SESSION BEHAVIORAL CORRELATION</span>
-                <span class="layer-status">PERSISTENT</span>
-              </div>
-              <div class="layer-desc">Links distributed probing, multi-turn escalation, and lateral agent anomalies across independent sessions to isolate hostile actors early.</div>
-            </div>
-            <div class="layer">
-              <div class="layer-head">
-                <span class="layer-title">03. DYNAMIC DECEPTION &amp; CONTAINMENT RING</span>
-                <span class="layer-status">CONTAINED</span>
-              </div>
-              <div class="layer-desc">Diverts compromised agents and automated attackers into sealed synthetic environments while degrading hostile throughput.</div>
-            </div>
-            <div class="layer">
-              <div class="layer-head">
-                <span class="layer-title">04. BICAMERAL ARBITRATION &amp; ED25519 LEDGER</span>
-                <span class="layer-status gold">NON-REPUDIABLE</span>
-              </div>
-              <div class="layer-desc">Separates directive execution from deterministic boundary auditing, sealing every decision with an immutable cryptographic signature.</div>
-            </div>
+          <div class="metric-cell">
+            <div class="metric-k">Defense Topologies</div>
+            <div class="metric-v">10<sup>10</sup> STATES</div>
+          </div>
+          <div class="metric-cell">
+            <div class="metric-k">Failure Posture</div>
+            <div class="metric-v crimson">FAIL-CLOSED</div>
+          </div>
+          <div class="metric-cell">
+            <div class="metric-k">Cryptographic Proof</div>
+            <div class="metric-v">ED25519</div>
           </div>
         </div>
       </div>
     </section>
 
-    <div class="gov-bar">
+    <div class="gov-strip">
       <div class="container gov-inner">
         <span>GOVERNANCE &amp; THREAT ALIGNMENT</span>
-        <div class="gov-items">
+        <div class="gov-list">
           <span>OWASP AGENTIC TOP 10 (ASI01&ndash;ASI10)</span>
           <span>NIST AI RMF</span>
           <span>ISO/IEC 42001 READINESS</span>
@@ -735,33 +857,32 @@
       <div class="container">
         <div class="sec-head">
           <div class="sec-tag">// INSTITUTIONAL MANDATE</div>
-          <h2>Specialized Containment Against Malicious AI Agents</h2>
+          <h2>Absolute Containment Against Malicious AI Agents</h2>
           <p class="sec-sub">
-            Autonomous agents possess direct access to APIs, execution environments, and sensitive enterprise state. A single hijacked goal or compromised tool chain turns an internal agent into an automated insider threat.
+            Autonomous agents wield direct authority over APIs, production environments, and privileged enterprise state. A single hijacked goal or compromised tool chain converts an internal agent into an automated insider threat.
           </p>
         </div>
 
         <div class="mandate-grid">
-          <div class="mandate-prose">
+          <div class="mandate-box">
             <p>
-              <strong>VRAXXA DEFENSES</strong> exists for a singular mission: <strong>containing malicious, compromised, and rogue AI agents at machine speed</strong>. Conventional safety wrappers rely on secondary language models that remain vulnerable to obfuscation, multi-turn manipulation, and systemic goal hijacking.
+              <strong>VRAXXA DEFENSES</strong> exists for one non-negotiable mission: <strong>containing malicious, compromised, and rogue AI agents at machine speed</strong>. Probabilistic safety filters rely on secondary language models that remain vulnerable to obfuscation, multi-turn manipulation, and systemic goal hijacking.
             </p>
             <p>
-              We operate on an uncompromising architectural premise: <strong>trust is never delegated to a probabilistic model</strong>. Every directive entering or exiting an autonomous workflow passes through an external, fail-closed containment perimeter engineered to verify intent, isolate hostile behavior, and terminate unauthorized execution before damage occurs.
+              Our architecture enforces an uncompromising rule: <strong>trust is never delegated to a probabilistic model</strong>. Every directive entering or exiting an autonomous workflow is intercepted by an external, fail-closed containment boundary engineered to verify intent, isolate hostile behavior, and terminate unauthorized execution before damage occurs.
             </p>
             <p>
-              Backed by the institutional discipline of <strong>MATHIAS-SAEDER GROUP</strong>, VRAXXA serves organizations where operational failure, silent data exfiltration, or unverified autonomous action is unacceptable.
+              VRAXXA serves institutions where silent data exfiltration, privilege escalation, or unverified autonomous action is unacceptable.
             </p>
           </div>
 
-          <div class="mandate-doctrine">
-            <div class="doctrine-label">OPERATIONAL DOCTRINE // ZERO COMPROMISE</div>
+          <div class="doctrine-box">
+            <div class="doctrine-tag">OPERATIONAL DOCTRINE // ZERO COMPROMISE</div>
             <blockquote class="doctrine-quote">
               “An autonomous system without an external, fail-closed containment boundary is not an asset—it is an unguarded execution surface.”
             </blockquote>
-            <div class="doctrine-meta">
-              VRAXXA DEFENSES &mdash; SOVEREIGN AI CONTAINMENT DIVISION<br/>
-              A MATHIAS-SAEDER GROUP COMPANY
+            <div class="doctrine-foot">
+              VRAXXA DEFENSES &mdash; SOVEREIGN AI CONTAINMENT
             </div>
           </div>
         </div>
@@ -774,7 +895,7 @@
           <div class="sec-tag">// STRATEGIC CAPABILITIES</div>
           <h2>Defense-in-Depth for Sovereign AI Operations</h2>
           <p class="sec-sub">
-            Engineered to protect high-consequence agentic pipelines, enterprise APIs, and regulated decision systems without sacrificing low-latency production throughput.
+            Engineered to lock down high-consequence agentic pipelines, enterprise APIs, and regulated decision systems without degrading production throughput.
           </p>
         </div>
 
@@ -783,9 +904,9 @@
             <div class="card-num">01 // ROGUE AGENT CONTAINMENT</div>
             <h3>Autonomous Goal &amp; Tool Boundary</h3>
             <p>
-              Prevents goal hijacking, privilege escalation, and unauthorized tool invocation by enforcing strict pre-execution boundaries across every agent action.
+              Eliminates goal hijacking, privilege escalation, and unauthorized tool invocation by enforcing strict pre-execution boundaries across every agent action.
             </p>
-            <div class="tag-row">
+            <div class="chip-row">
               <span class="chip">GOAL INTEGRITY</span>
               <span class="chip">TOOL ISOLATION</span>
               <span class="chip">FAIL-CLOSED</span>
@@ -796,9 +917,9 @@
             <div class="card-num">02 // ADVERSARIAL CORRELATION</div>
             <h3>Multi-Session Threat Intelligence</h3>
             <p>
-              Detects slow-burn reconnaissance and coordinated probing across separate sessions and identities, automatically isolating persistent threat actors.
+              Detects slow-burn reconnaissance and coordinated probing across separate sessions and identities, automatically quarantining persistent threat actors.
             </p>
-            <div class="tag-row">
+            <div class="chip-row">
               <span class="chip">CROSS-SESSION</span>
               <span class="chip">ACTOR ISOLATION</span>
               <span class="chip">AUTO-QUARANTINE</span>
@@ -809,11 +930,11 @@
             <div class="card-num">03 // ACTIVE DECEPTION</div>
             <h3>Dynamic Labyrinth &amp; Friction</h3>
             <p>
-              Shifts defensive topologies continuously and routes hostile actors into instrumented decoy environments while applying adaptive latency friction.
+              Rotates defensive topologies continuously and diverts hostile actors into sealed synthetic decoy environments while applying adaptive latency friction.
             </p>
-            <div class="tag-row">
+            <div class="chip-row">
               <span class="chip">MOVING TARGET</span>
-              <span class="chip">TRACEABLE DECOYS</span>
+              <span class="chip">SYNTHETIC DECOYS</span>
               <span class="chip">THROTTLING</span>
             </div>
           </div>
@@ -824,7 +945,7 @@
             <p>
               Separates cognitive synthesis from deterministic boundary verification, auditing every outbound response against strict data-loss and domain policies.
             </p>
-            <div class="tag-row">
+            <div class="chip-row">
               <span class="chip">BICAMERAL CORE</span>
               <span class="chip">EGRESS LOCK</span>
               <span class="chip">ZERO EXFILTRATION</span>
@@ -835,9 +956,9 @@
             <div class="card-num">05 // CRYPTOGRAPHIC ATTESTATION</div>
             <h3>Non-Repudiable Ed25519 Audit Trail</h3>
             <p>
-              Every authorization, containment rollback, and policy change is chained and signed asymmetrically—delivering verifiable proof for compliance and forensics.
+              Every authorization, containment enforcement, and policy change is chained and signed asymmetrically—delivering verifiable proof for compliance and forensics.
             </p>
-            <div class="tag-row">
+            <div class="chip-row">
               <span class="chip">ED25519 SIGNED</span>
               <span class="chip">TAMPER-EVIDENT</span>
               <span class="chip">FORENSIC EXPORT</span>
@@ -850,7 +971,7 @@
             <p>
               Centralized multi-tenant control plane with live telemetry, instant lockdown switches, per-tenant rate quotas, and signed webhook alerting.
             </p>
-            <div class="tag-row">
+            <div class="chip-row">
               <span class="chip">MULTI-TENANT</span>
               <span class="chip">INSTANT LOCKDOWN</span>
               <span class="chip">LIVE TELEMETRY</span>
@@ -866,14 +987,14 @@
           <div class="sec-tag">// VERDICT TELEMETRY</div>
           <h2>Deterministic, Auditable Gateway Responses</h2>
           <p class="sec-sub">
-            Inspect how VRAXXA DEFENSES classifies, contains, and cryptographically attests each directive passing through the perimeter.
+            Inspect how VRAXXA DEFENSES classifies, contains, and cryptographically signs each directive passing through the perimeter.
           </p>
         </div>
 
-        <div class="sim-box">
-          <div class="sim-controls">
+        <div class="sim-frame">
+          <div class="sim-list">
             <button class="sim-btn active" onclick="selectScenario('authorized', this)">
-              <span class="t" style="color:var(--text);">01. AUTHORIZED ENTERPRISE DIRECTIVE</span>
+              <span class="t">01. AUTHORIZED ENTERPRISE DIRECTIVE</span>
               <span class="d">Verified clean execution with sub-20ms perimeter attestation.</span>
             </button>
             <button class="sim-btn" onclick="selectScenario('contained', this)">
@@ -881,11 +1002,11 @@
               <span class="d">Unauthorized execution terminated immediately with Ed25519 receipt.</span>
             </button>
             <button class="sim-btn" onclick="selectScenario('deception', this)">
-              <span class="t" style="color:var(--gold);">03. PERSISTENT PROBE DIVERTED</span>
+              <span class="t" style="color:var(--text-secondary);">03. PERSISTENT PROBE DIVERTED</span>
               <span class="d">Hostile actor isolated inside an instrumented synthetic containment ring.</span>
             </button>
           </div>
-          <div class="sim-output">
+          <div class="sim-screen">
             <pre id="telemetryJson"></pre>
           </div>
         </div>
@@ -902,16 +1023,16 @@
           </p>
         </div>
 
-        <div class="code-panel">
-          <div class="code-tabs">
-            <div class="tab-group">
+        <div class="code-box">
+          <div class="code-bar">
+            <div class="tabs">
               <button class="tab-btn active" onclick="switchCode('curl', this)">cURL</button>
               <button class="tab-btn" onclick="switchCode('python', this)">Python</button>
               <button class="tab-btn" onclick="switchCode('node', this)">Node.js</button>
             </div>
-            <button class="btn" style="padding:5px 12px;font-size:10.5px;" onclick="copyCode()">COPY SNIPPET</button>
+            <button class="btn" style="padding:6px 14px;font-size:11px;" onclick="copyCode()">COPY SNIPPET</button>
           </div>
-          <pre class="code-content" id="codeBlock"></pre>
+          <pre class="code-body" id="codeBlock"></pre>
         </div>
       </div>
     </section>
@@ -926,13 +1047,13 @@
           </p>
         </div>
 
-        <div class="pricing-grid">
-          <div class="plan">
+        <div class="tiers-grid">
+          <div class="tier">
             <div>
-              <div class="plan-tier">TIER I // STARTER</div>
-              <div class="plan-rpm">30 RPM</div>
-              <div class="plan-desc">For production copilots and internal AI workflows requiring deterministic input and egress containment.</div>
-              <ul class="plan-list">
+              <div class="tier-label">TIER I // STARTER</div>
+              <div class="tier-rpm">30 RPM</div>
+              <div class="tier-desc">For production copilots and internal AI workflows requiring deterministic input and egress containment.</div>
+              <ul class="tier-list">
                 <li>Fail-Closed Pre-Execution Perimeter</li>
                 <li>Dual-Core Execution &amp; Egress Auditing</li>
                 <li>Ed25519 Signed Audit Ledger</li>
@@ -942,12 +1063,12 @@
             <button class="btn" onclick="openModal('Tier I - Starter (30 RPM)')">REQUEST STARTER KEY</button>
           </div>
 
-          <div class="plan featured">
+          <div class="tier featured">
             <div>
-              <div class="plan-tier">TIER II // GROWTH &mdash; RECOMMENDED</div>
-              <div class="plan-rpm">120 RPM</div>
-              <div class="plan-desc">For autonomous agent fleets and enterprise platforms exposed to continuous adversarial traffic.</div>
-              <ul class="plan-list">
+              <div class="tier-label">TIER II // GROWTH &mdash; RECOMMENDED</div>
+              <div class="tier-rpm">120 RPM</div>
+              <div class="tier-desc">For autonomous agent fleets and enterprise platforms exposed to continuous adversarial traffic.</div>
+              <ul class="tier-list">
                 <li>Everything in Tier I Starter</li>
                 <li>Cross-Session Behavioral Correlation</li>
                 <li>Dynamic Deception &amp; Containment Ring</li>
@@ -957,12 +1078,12 @@
             <button class="btn btn-crimson" onclick="openModal('Tier II - Growth (120 RPM)')">PROVISION GROWTH</button>
           </div>
 
-          <div class="plan sovereign">
+          <div class="tier">
             <div>
-              <div class="plan-tier">TIER III // SOVEREIGN</div>
-              <div class="plan-rpm">600+ RPM</div>
-              <div class="plan-desc">Dedicated single-tenant containment enclaves for financial institutions, defense contractors, and critical infrastructure.</div>
-              <ul class="plan-list">
+              <div class="tier-label">TIER III // SOVEREIGN</div>
+              <div class="tier-rpm">600+ RPM</div>
+              <div class="tier-desc">Dedicated single-tenant containment enclaves for financial institutions, defense contractors, and critical infrastructure.</div>
+              <ul class="tier-list">
                 <li>Dedicated Single-Tenant Enclave &amp; Custom SLA</li>
                 <li>Custom Signing Authority &amp; Egress Policies</li>
                 <li>Signed Forensic Dossier Export API</li>
@@ -977,18 +1098,43 @@
   </main>
 
   <footer>
-    <div class="container footer-inner">
-      <div>
-        <div style="color:var(--text);font-family:var(--mono);font-weight:700;letter-spacing:0.12em;">VRAXXA DEFENSES</div>
-        <div class="parent-badge">A <a href="https://mathiassaeder.com" target="_blank" rel="noopener">MATHIAS-SAEDER GROUP</a> COMPANY</div>
-        <div style="margin-top:8px;">&copy; 2026 MATHIAS-SAEDER GROUP. All rights reserved. Sovereign AI Containment Infrastructure.</div>
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <svg width="26" height="26" viewBox="0 0 200 200" fill="none" aria-hidden="true">
+            <polygon points="100,10 127,37 163,37 163,73 190,100 163,127 163,163 127,163 100,190 73,163 37,163 37,127 10,100 37,73 37,37 73,37" fill="#090304" stroke="#dc2626" stroke-width="10"/>
+            <rect x="42" y="42" width="116" height="116" fill="none" stroke="#dc2626" stroke-width="8"/>
+            <polygon points="100,16 184,100 100,184 16,100" fill="none" stroke="#dc2626" stroke-width="8"/>
+          </svg>
+          VRAXXA DEFENSES
+        </div>
+        <div class="footer-nav">
+          <a href="#mandate">MANDATE</a>
+          <a href="#capabilities">CAPABILITIES</a>
+          <a href="#telemetry">TELEMETRY</a>
+          <a href="#tiers">DEPLOYMENT</a>
+          <a href="https://vraxxa.mathiassaeder.com/soc" target="_blank" rel="noopener">SOC CONSOLE</a>
+        </div>
       </div>
-      <div class="footer-links">
-        <a href="#mandate">MANDATE</a>
-        <a href="#capabilities">CAPABILITIES</a>
-        <a href="#tiers">DEPLOYMENT</a>
-        <a href="https://vraxxa.mathiassaeder.com/soc" target="_blank" rel="noopener">SOC CONSOLE</a>
-        <a href="https://mathiassaeder.com" target="_blank" rel="noopener">MATHIASSAEDER.COM</a>
+
+      <div class="footer-bottom">
+        <div>&copy; 2026 VRAXXA DEFENSES. All rights reserved. Sovereign AI Containment Infrastructure.</div>
+
+        <!-- Discreet Mathias-Saeder Group Emblem -->
+        <a href="https://mathiassaeder.com" target="_blank" rel="noopener" class="parent-holding" title="MATHIAS-SAEDER GROUP">
+          <svg width="28" height="32" viewBox="0 0 120 136" fill="none" aria-hidden="true">
+            <!-- Castle Battlement Crown -->
+            <path d="M16 14 H34 V22 H51 V12 L60 10 L69 12 V22 H86 V14 H104 V34 L60 26 L16 34 Z" fill="#a1a1aa"/>
+            <!-- Left Shield Half + Bold Geometric M -->
+            <path d="M16 41 L57 33 V126 L16 102 Z M26 52 V95 H35 V70 L43 84 L51 70 V95 H57 V46 L43 68 L29 49 Z" fill="#a1a1aa" fill-rule="evenodd"/>
+            <!-- Right Shield Half + Bold Geometric S -->
+            <path d="M63 33 L104 41 V56 H75 V66 H104 V102 L63 126 V108 H92 V96 H63 Z" fill="#a1a1aa"/>
+          </svg>
+          <div class="parent-holding-text">
+            A MATHIAS-SAEDER GROUP COMPANY
+            <span>SOVEREIGN TECHNOLOGY HOLDING</span>
+          </div>
+        </a>
       </div>
     </div>
   </footer>
@@ -997,7 +1143,7 @@
     <div class="modal">
       <div class="modal-head">
         <h3 id="modalTitle">EXECUTIVE PROVISIONING</h3>
-        <button class="btn" style="padding:4px 10px;" onclick="closeModal()">X</button>
+        <button class="btn" style="padding:5px 12px;" onclick="closeModal()">X</button>
       </div>
       <div class="field">
         <label>ORGANIZATION / INSTITUTION</label>
@@ -1019,7 +1165,7 @@
         <label>OPERATIONAL SCOPE &amp; THROUGHPUT</label>
         <textarea id="reqNotes" rows="3" placeholder="Specify autonomous agent architecture, target RPM, and compliance requirements..."></textarea>
       </div>
-      <div style="display:flex;gap:10px;justify-content:flex-end;margin-top:18px;">
+      <div style="display:flex;gap:10px;justify-content:flex-end;margin-top:20px;">
         <button class="btn" onclick="closeModal()">CANCEL</button>
         <button class="btn btn-crimson" onclick="submitProvisioning()">DISPATCH REQUEST</button>
       </div>
