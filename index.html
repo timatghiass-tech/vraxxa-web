@@ -9,24 +9,24 @@
   <link rel="canonical" href="https://vraxxadefenses.com/" />
   <meta property="og:type" content="website" />
   <meta property="og:title" content="VRAXXA DEFENSES // Sovereign AI Containment" />
-  <meta property="og:description" content="Deterministic, fail-closed perimeter infrastructure engineered to neutralize rogue, hijacked, and malicious AI agents." />
+  <meta property="og:description" content="Deterministic, fail-closed perimeter infrastructure engineered to bind and neutralize rogue, hijacked, and malicious AI agents." />
   <meta property="og:url" content="https://vraxxadefenses.com/" />
   <meta property="og:site_name" content="VRAXXA DEFENSES" />
   <style>
     :root {
       --bg: #020203;
-      --bg-surface: #070709;
-      --panel: #0b0b0e;
-      --panel-raised: #101015;
-      --border: #191920;
-      --border-heavy: #272730;
+      --bg-surface: #060608;
+      --panel: #0a0a0d;
+      --panel-raised: #0f0f14;
+      --border: #18181f;
+      --border-heavy: #262630;
       --crimson: #dc2626;
       --crimson-bright: #ef4444;
       --crimson-deep: #7f1d1d;
-      --crimson-tint: rgba(220, 38, 38, 0.12);
+      --crimson-tint: rgba(220, 38, 38, 0.11);
       --text: #f8fafc;
       --text-secondary: #a1a1aa;
-      --text-muted: #6e6e77;
+      --text-muted: #686873;
       --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
       --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
     }
@@ -37,15 +37,15 @@
       background: var(--bg);
       color: var(--text);
       font-family: var(--sans);
-      line-height: 1.6;
+      line-height: 1.62;
       -webkit-font-smoothing: antialiased;
       overflow-x: hidden;
     }
 
     a { color: inherit; text-decoration: none; }
-    .container { max-width: 1360px; margin: 0 auto; padding: 0 32px; }
+    .container { max-width: 1380px; margin: 0 auto; padding: 0 32px; }
 
-    /* Top Command Bar */
+    /* Command Header */
     header {
       position: sticky;
       top: 0;
@@ -58,7 +58,7 @@
       display: flex;
       align-items: center;
       justify-content: space-between;
-      height: 88px;
+      height: 94px;
       gap: 24px;
     }
     .brand {
@@ -66,25 +66,59 @@
       align-items: center;
       gap: 18px;
     }
+    .brand-sigil-crop {
+      width: 64px;
+      height: 64px;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border: 1px solid rgba(220, 38, 38, 0.35);
+      background: #000;
+      flex-shrink: 0;
+    }
+    .brand-sigil-crop img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: 50% 35%;
+      transform: scale(1.65);
+      mix-blend-mode: lighten;
+      filter: contrast(1.15) saturate(1.15);
+    }
+    .brand-wordmark {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
     .brand-title {
       font-family: var(--mono);
-      font-size: clamp(20px, 2.1vw, 26px);
+      font-size: clamp(22px, 2.3vw, 30px);
       font-weight: 800;
-      letter-spacing: 0.18em;
+      letter-spacing: 0.2em;
       color: var(--text);
       line-height: 1;
     }
     .brand-title span {
       color: var(--crimson);
     }
+    .brand-sub {
+      font-family: var(--mono);
+      font-size: 9.5px;
+      font-weight: 600;
+      letter-spacing: 0.26em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+    }
+
     .nav-links {
       display: flex;
       align-items: center;
-      gap: 32px;
+      gap: 30px;
       font-family: var(--mono);
-      font-size: 12px;
+      font-size: 11.5px;
       font-weight: 600;
-      letter-spacing: 0.12em;
+      letter-spacing: 0.14em;
       text-transform: uppercase;
       color: var(--text-secondary);
     }
@@ -98,9 +132,9 @@
       gap: 10px;
       padding: 13px 24px;
       font-family: var(--mono);
-      font-size: 12px;
+      font-size: 11.5px;
       font-weight: 700;
-      letter-spacing: 0.12em;
+      letter-spacing: 0.14em;
       text-transform: uppercase;
       border: 1px solid var(--border-heavy);
       background: var(--panel);
@@ -122,123 +156,167 @@
       border-color: #b91c1c;
     }
 
-    /* Monumental Hero with Sentinel Optical Backdrop */
+    /* Monumental Hero with Goetic Containment Seal */
     .hero {
       position: relative;
-      padding: 104px 0 92px;
+      padding: 88px 0 84px;
       border-bottom: 1px solid var(--border-heavy);
       background:
-        linear-gradient(to right, rgba(2, 2, 3, 0.96) 44%, rgba(2, 2, 3, 0.72) 100%),
-        repeating-linear-gradient(0deg, rgba(255,255,255,0.015) 0px, rgba(255,255,255,0.015) 1px, transparent 1px, transparent 48px),
-        repeating-linear-gradient(90deg, rgba(255,255,255,0.015) 0px, rgba(255,255,255,0.015) 1px, transparent 1px, transparent 48px);
+        radial-gradient(circle at 76% 46%, rgba(220, 38, 38, 0.13), transparent 44%),
+        repeating-linear-gradient(0deg, rgba(255,255,255,0.014) 0px, rgba(255,255,255,0.014) 1px, transparent 1px, transparent 56px),
+        repeating-linear-gradient(90deg, rgba(255,255,255,0.014) 0px, rgba(255,255,255,0.014) 1px, transparent 1px, transparent 56px);
     }
-    .sentinel-backdrop {
-      position: absolute;
-      right: 4%;
-      top: 50%;
-      transform: translateY(-50%);
-      width: 540px;
-      height: 540px;
-      pointer-events: none;
-      display: flex;
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.12fr 0.88fr;
+      gap: 48px;
       align-items: center;
-      justify-content: center;
-      opacity: 0.92;
-    }
-    .sentinel-iris {
-      position: absolute;
-      width: 440px;
-      height: 440px;
-      border-radius: 50%;
-      background: radial-gradient(circle, rgba(220, 38, 38, 0.24) 0%, rgba(127, 29, 29, 0.08) 45%, transparent 72%);
-      border: 1px solid rgba(220, 38, 38, 0.22);
-      box-shadow: 0 0 120px rgba(220, 38, 38, 0.18);
-    }
-    .sentinel-ring {
-      position: absolute;
-      width: 340px;
-      height: 340px;
-      border-radius: 50%;
-      border: 1px dashed rgba(220, 38, 38, 0.28);
-    }
-    .hero-content {
-      position: relative;
-      z-index: 2;
-      max-width: 820px;
+      margin-bottom: 64px;
     }
     .eyebrow {
       display: inline-flex;
       align-items: center;
       gap: 10px;
       font-family: var(--mono);
-      font-size: 11.5px;
+      font-size: 11px;
       font-weight: 700;
-      letter-spacing: 0.16em;
+      letter-spacing: 0.18em;
       text-transform: uppercase;
       color: var(--crimson-bright);
       border-left: 3px solid var(--crimson);
       background: var(--crimson-tint);
       padding: 8px 16px;
-      margin-bottom: 28px;
+      margin-bottom: 24px;
     }
     .eyebrow .dot {
       width: 7px;
       height: 7px;
       background: var(--crimson-bright);
-      box-shadow: 0 0 10px var(--crimson-bright);
+      box-shadow: 0 0 12px var(--crimson-bright);
     }
-    h1 {
-      font-size: clamp(42px, 5.4vw, 72px);
-      line-height: 1.02;
+    .hero-kicker {
+      font-family: var(--mono);
+      font-size: clamp(18px, 2vw, 24px);
       font-weight: 800;
-      letter-spacing: -0.035em;
+      letter-spacing: 0.28em;
+      text-transform: uppercase;
+      color: var(--text);
+      margin-bottom: 12px;
+    }
+    .hero-kicker span { color: var(--crimson); }
+    h1 {
+      font-size: clamp(40px, 5vw, 68px);
+      line-height: 1.03;
+      font-weight: 800;
+      letter-spacing: -0.03em;
       text-transform: uppercase;
       color: var(--text);
       margin-bottom: 26px;
     }
-    h1 span {
-      color: var(--crimson);
-    }
+    h1 span { color: var(--crimson); }
     .hero-desc {
-      font-size: 18px;
+      font-size: 17.5px;
       color: var(--text-secondary);
-      max-width: 680px;
-      margin-bottom: 40px;
-      line-height: 1.65;
+      max-width: 650px;
+      margin-bottom: 38px;
+      line-height: 1.66;
     }
     .hero-cta {
       display: flex;
       flex-wrap: wrap;
       gap: 16px;
-      margin-bottom: 56px;
     }
     .hero-cta .btn {
       padding: 16px 30px;
-      font-size: 12.5px;
+      font-size: 12px;
     }
 
+    /* Goetic Astrolabe & Official VRAXXA Seal Frame */
+    .seal-chamber {
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      aspect-ratio: 1 / 1;
+      max-width: 520px;
+      width: 100%;
+      margin: 0 auto;
+      border: 1px solid var(--border-heavy);
+      background: radial-gradient(circle at center, #0e0304 0%, #020203 74%);
+      box-shadow: 0 32px 90px rgba(0, 0, 0, 0.9), inset 0 0 60px rgba(220, 38, 38, 0.08);
+    }
+    /* Geometric Containment Rings (Ars Goetia inspired) */
+    .ring-outer {
+      position: absolute;
+      inset: 18px;
+      border-radius: 50%;
+      border: 1px solid rgba(220, 38, 38, 0.32);
+      pointer-events: none;
+    }
+    .ring-dashed {
+      position: absolute;
+      inset: 34px;
+      border-radius: 50%;
+      border: 1px dashed rgba(220, 38, 38, 0.24);
+      pointer-events: none;
+    }
+    .axis-mark {
+      position: absolute;
+      font-family: var(--mono);
+      font-size: 9.5px;
+      font-weight: 700;
+      letter-spacing: 0.2em;
+      color: var(--text-muted);
+      pointer-events: none;
+    }
+    .axis-n { top: 6px; left: 50%; transform: translateX(-50%); color: var(--crimson-bright); }
+    .axis-s { bottom: 6px; left: 50%; transform: translateX(-50%); }
+    .axis-w { left: 8px; top: 50%; transform: translateY(-50%) rotate(-90deg); }
+    .axis-e { right: 8px; top: 50%; transform: translateY(-50%) rotate(90deg); }
+
+    .seal-viewport {
+      position: relative;
+      width: 84%;
+      height: 84%;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .seal-viewport img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: 50% 47%;
+      /* Crops out the bottom-right corner cleanly while keeping the entire sigil + VRAXXA wordmark centered */
+      transform: scale(1.16);
+      mix-blend-mode: lighten;
+      filter: contrast(1.14) saturate(1.12);
+    }
+
+    /* Metrics Bar */
     .metrics-bar {
       display: grid;
       grid-template-columns: repeat(4, 1fr);
       border: 1px solid var(--border-heavy);
-      background: rgba(7, 7, 9, 0.9);
+      background: var(--bg-surface);
     }
     .metric-cell {
-      padding: 22px 24px;
+      padding: 24px 26px;
       border-right: 1px solid var(--border-heavy);
     }
     .metric-cell:last-child { border-right: none; }
     .metric-k {
       font-family: var(--mono);
       font-size: 10.5px;
-      letter-spacing: 0.14em;
+      letter-spacing: 0.16em;
       text-transform: uppercase;
       color: var(--text-muted);
       margin-bottom: 6px;
     }
     .metric-v {
       font-family: var(--mono);
-      font-size: 20px;
+      font-size: 21px;
       font-weight: 800;
       color: var(--text);
       letter-spacing: 0.04em;
@@ -259,7 +337,7 @@
       gap: 16px;
       font-family: var(--mono);
       font-size: 11px;
-      letter-spacing: 0.12em;
+      letter-spacing: 0.14em;
       color: var(--text-muted);
     }
     .gov-list {
@@ -274,20 +352,20 @@
       color: var(--crimson);
     }
 
-    /* Section Architecture */
+    /* Sections */
     section {
       padding: 96px 0;
       border-bottom: 1px solid var(--border-heavy);
     }
     .sec-head {
-      max-width: 820px;
+      max-width: 840px;
       margin-bottom: 54px;
     }
     .sec-tag {
       font-family: var(--mono);
       font-size: 11.5px;
       font-weight: 700;
-      letter-spacing: 0.18em;
+      letter-spacing: 0.2em;
       text-transform: uppercase;
       color: var(--crimson-bright);
       margin-bottom: 12px;
@@ -305,7 +383,7 @@
       font-size: 16.5px;
     }
 
-    /* Mandate Split */
+    /* Contrarian Thesis & Institutional Mandate */
     .mandate-grid {
       display: grid;
       grid-template-columns: 1.25fr 0.75fr;
@@ -315,7 +393,7 @@
       background: var(--panel);
       border: 1px solid var(--border-heavy);
       border-left: 4px solid var(--crimson);
-      padding: 40px;
+      padding: 42px;
       display: flex;
       flex-direction: column;
       gap: 22px;
@@ -332,7 +410,7 @@
       background: var(--bg-surface);
       border: 1px solid var(--border-heavy);
       border-top: 4px solid var(--crimson);
-      padding: 40px;
+      padding: 42px;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
@@ -342,25 +420,25 @@
       font-family: var(--mono);
       font-size: 11px;
       font-weight: 700;
-      letter-spacing: 0.16em;
+      letter-spacing: 0.18em;
       color: var(--crimson-bright);
     }
     .doctrine-quote {
       font-size: 20px;
-      line-height: 1.45;
+      line-height: 1.46;
       font-weight: 600;
       color: var(--text);
     }
     .doctrine-foot {
       font-family: var(--mono);
       font-size: 11px;
-      letter-spacing: 0.1em;
+      letter-spacing: 0.12em;
       color: var(--text-muted);
       border-top: 1px solid var(--border);
       padding-top: 18px;
     }
 
-    /* Perimeter Layers + Capabilities */
+    /* Capabilities Grid */
     .cap-grid {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(380px, 1fr));
@@ -369,8 +447,7 @@
     .card {
       background: var(--panel);
       border: 1px solid var(--border-heavy);
-      padding: 34px;
-      position: relative;
+      padding: 36px;
       transition: border-color 0.16s ease, background 0.16s ease;
     }
     .card:hover {
@@ -381,7 +458,7 @@
       font-family: var(--mono);
       font-size: 11px;
       font-weight: 700;
-      letter-spacing: 0.15em;
+      letter-spacing: 0.16em;
       color: var(--crimson-bright);
       margin-bottom: 14px;
     }
@@ -565,7 +642,7 @@
       margin-right: 8px;
     }
 
-    /* Footer with Discreet Mathias-Saeder Group Shield */
+    /* Footer with Discreet Mathias-Saeder Group Logo */
     footer {
       padding: 56px 0 48px;
       background: #010102;
@@ -586,10 +663,26 @@
       align-items: center;
       gap: 14px;
       font-family: var(--mono);
-      font-size: 16px;
+      font-size: 18px;
       font-weight: 800;
-      letter-spacing: 0.16em;
+      letter-spacing: 0.18em;
       color: var(--text);
+    }
+    .footer-brand span { color: var(--crimson); }
+    .footer-sigil-mini {
+      width: 34px;
+      height: 34px;
+      overflow: hidden;
+      border: 1px solid rgba(220, 38, 38, 0.35);
+      background: #000;
+    }
+    .footer-sigil-mini img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: 50% 35%;
+      transform: scale(1.65);
+      mix-blend-mode: lighten;
     }
     .footer-nav {
       display: flex;
@@ -612,17 +705,33 @@
       display: inline-flex;
       align-items: center;
       gap: 12px;
-      opacity: 0.78;
+      opacity: 0.76;
       transition: opacity 0.16s ease;
     }
     .parent-holding:hover { opacity: 1; }
+    .parent-shield-crop {
+      width: 34px;
+      height: 38px;
+      overflow: hidden;
+      background: #010102;
+      flex-shrink: 0;
+    }
+    .parent-shield-crop img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: 50% 33%;
+      transform: scale(2.15);
+      filter: grayscale(100%) contrast(1.5) brightness(1.05);
+      mix-blend-mode: lighten;
+    }
     .parent-holding-text {
       font-family: var(--mono);
       font-size: 10px;
       letter-spacing: 0.18em;
       text-transform: uppercase;
       color: var(--text-secondary);
-      line-height: 1.4;
+      line-height: 1.45;
     }
     .parent-holding-text span {
       display: block;
@@ -688,9 +797,9 @@
       border-color: var(--crimson);
     }
 
-    @media (max-width: 1040px) {
-      .sentinel-backdrop { opacity: 0.28; right: -10%; }
-      .mandate-grid, .sim-frame { grid-template-columns: 1fr; }
+    @media (max-width: 1060px) {
+      .hero-grid, .mandate-grid, .sim-frame { grid-template-columns: 1fr; }
+      .seal-chamber { max-width: 400px; }
       .sim-list { border-right: none; border-bottom: 1px solid var(--border-heavy); }
       .metrics-bar { grid-template-columns: repeat(2, 1fr); }
       .metric-cell:nth-child(2) { border-right: none; }
@@ -704,55 +813,18 @@
   <header>
     <div class="container nav-inner">
       <a href="#" class="brand">
-        <!-- Official VRAXXA Crimson Thorn-Lattice Sigil -->
-        <svg width="52" height="52" viewBox="0 0 200 200" fill="none" aria-hidden="true">
-          <defs>
-            <linearGradient id="vrxCrimson" x1="20" y1="20" x2="180" y2="180" gradientUnits="userSpaceOnUse">
-              <stop offset="0%" stop-color="#ef4444"/>
-              <stop offset="50%" stop-color="#b91c1c"/>
-              <stop offset="100%" stop-color="#7f1d1d"/>
-            </linearGradient>
-            <clipPath id="vrxStarClip">
-              <polygon points="100,12 126,38 162,38 162,74 188,100 162,126 162,162 126,162 100,188 74,162 38,162 38,126 12,100 38,74 38,38 74,38"/>
-            </clipPath>
-          </defs>
-          <!-- Outer 8-point barbed silhouette -->
-          <polygon points="100,10 127,37 163,37 163,73 190,100 163,127 163,163 127,163 100,190 73,163 37,163 37,127 10,100 37,73 37,37 73,37" fill="#090304" stroke="url(#vrxCrimson)" stroke-width="6"/>
-          <!-- Woven internal lattice bars -->
-          <g clip-path="url(#vrxStarClip)" stroke="url(#vrxCrimson)" stroke-width="5.5">
-            <line x1="20" y1="150" x2="150" y2="20"/>
-            <line x1="50" y1="180" x2="180" y2="50"/>
-            <line x1="50" y1="20" x2="180" y2="150"/>
-            <line x1="20" y1="50" x2="150" y2="180"/>
-            <rect x="38" y="38" width="124" height="124" fill="none"/>
-            <polygon points="100,12 188,100 100,188 12,100" fill="none"/>
-          </g>
-          <!-- Perimeter thorns -->
-          <g fill="url(#vrxCrimson)">
-            <polygon points="100,2 95,14 105,14"/>
-            <polygon points="100,198 95,186 105,186"/>
-            <polygon points="2,100 14,95 14,105"/>
-            <polygon points="198,100 186,95 186,105"/>
-            <polygon points="31,31 43,35 35,43"/>
-            <polygon points="169,31 157,35 165,43"/>
-            <polygon points="169,169 157,165 165,157"/>
-            <polygon points="31,169 43,165 35,157"/>
-            <polygon points="55,37 59,28 64,37"/>
-            <polygon points="136,37 141,28 145,37"/>
-            <polygon points="55,163 59,172 64,163"/>
-            <polygon points="136,163 141,172 145,163"/>
-            <polygon points="37,55 28,59 37,64"/>
-            <polygon points="37,136 28,141 37,145"/>
-            <polygon points="163,55 172,59 163,64"/>
-            <polygon points="163,136 172,141 163,145"/>
-          </g>
-        </svg>
-        <div class="brand-title">VRAXXA <span>DEFENSES</span></div>
+        <div class="brand-sigil-crop">
+          <img src="Gemini_Generated_Image_nuh5chnuh5chnuh5.png" alt="VRAXXA DEFENSES Seal" />
+        </div>
+        <div class="brand-wordmark">
+          <div class="brand-title">VRAXXA <span>DEFENSES</span></div>
+          <div class="brand-sub">Sovereign Autonomous Containment</div>
+        </div>
       </a>
 
       <nav class="nav-links">
-        <a href="#mandate">Mandate</a>
-        <a href="#capabilities">Capabilities</a>
+        <a href="#thesis">Thesis</a>
+        <a href="#architecture">Architecture</a>
         <a href="#telemetry">Telemetry</a>
         <a href="#integration">Integration</a>
         <a href="#tiers">Deployment</a>
@@ -767,56 +839,35 @@
 
   <main>
     <section class="hero">
-      <!-- Monumental Crimson Sentinel Sigil Backdrop -->
-      <div class="sentinel-backdrop" aria-hidden="true">
-        <div class="sentinel-iris"></div>
-        <div class="sentinel-ring"></div>
-        <svg width="460" height="460" viewBox="0 0 200 200" fill="none" style="opacity:0.42;">
-          <defs>
-            <linearGradient id="heroSigilGrad" x1="15" y1="15" x2="185" y2="185" gradientUnits="userSpaceOnUse">
-              <stop offset="0%" stop-color="#ef4444"/>
-              <stop offset="55%" stop-color="#991b1b"/>
-              <stop offset="100%" stop-color="#450a0a"/>
-            </linearGradient>
-            <clipPath id="heroStarClip">
-              <polygon points="100,12 126,38 162,38 162,74 188,100 162,126 162,162 126,162 100,188 74,162 38,162 38,126 12,100 38,74 38,38 74,38"/>
-            </clipPath>
-          </defs>
-          <polygon points="100,10 127,37 163,37 163,73 190,100 163,127 163,163 127,163 100,190 73,163 37,163 37,127 10,100 37,73 37,37 73,37" fill="#050202" stroke="url(#heroSigilGrad)" stroke-width="5"/>
-          <g clip-path="url(#heroStarClip)" stroke="url(#heroSigilGrad)" stroke-width="4.5">
-            <line x1="20" y1="150" x2="150" y2="20"/>
-            <line x1="50" y1="180" x2="180" y2="50"/>
-            <line x1="50" y1="20" x2="180" y2="150"/>
-            <line x1="20" y1="50" x2="150" y2="180"/>
-            <rect x="38" y="38" width="124" height="124" fill="none"/>
-            <polygon points="100,12 188,100 100,188 12,100" fill="none"/>
-          </g>
-          <g fill="url(#heroSigilGrad)">
-            <polygon points="100,2 95,14 105,14"/>
-            <polygon points="100,198 95,186 105,186"/>
-            <polygon points="2,100 14,95 14,105"/>
-            <polygon points="198,100 186,95 186,105"/>
-            <polygon points="31,31 43,35 35,43"/>
-            <polygon points="169,31 157,35 165,43"/>
-            <polygon points="169,169 157,165 165,157"/>
-            <polygon points="31,169 43,165 35,157"/>
-          </g>
-        </svg>
-      </div>
-
       <div class="container">
-        <div class="hero-content">
-          <div class="eyebrow">
-            <span class="dot"></span>
-            SOVEREIGN CONTAINMENT RUNTIME // RELEASE 2.0
+        <div class="hero-grid">
+          <div>
+            <div class="eyebrow">
+              <span class="dot"></span>
+              CONTAINMENT RUNTIME 2.0 // FAIL-CLOSED PERIMETER
+            </div>
+            <div class="hero-kicker">VRAXXA <span>DEFENSES</span></div>
+            <h1>Bind the Autonomous. <span>Contain the Rogue.</span></h1>
+            <p class="hero-desc">
+              Alignment is not a guarantee—containment is. VRAXXA DEFENSES engineers deterministic, fail-closed perimeters built to bind, isolate, and neutralize malicious or hijacked AI agents before unauthorized execution occurs.
+            </p>
+            <div class="hero-cta">
+              <button class="btn btn-crimson" onclick="openModal('Enterprise Provisioning')">PROVISION ACCESS KEY</button>
+              <a href="#thesis" class="btn">THE CONTAINMENT THESIS</a>
+            </div>
           </div>
-          <h1>Deterministic Containment for <span>Rogue AI</span>.</h1>
-          <p class="hero-desc">
-            VRAXXA DEFENSES specializes in neutralizing malicious, hijacked, and misaligned autonomous AI agents before unauthorized execution occurs. Built as an uncompromising, fail-closed perimeter for critical enterprise infrastructure.
-          </p>
-          <div class="hero-cta">
-            <button class="btn btn-crimson" onclick="openModal('Enterprise Provisioning')">PROVISION ACCESS KEY</button>
-            <a href="#mandate" class="btn">INSTITUTIONAL MANDATE</a>
+
+          <!-- Official VRAXXA Sigil inside Geometric Containment Astrolabe -->
+          <div class="seal-chamber" aria-label="VRAXXA Containment Seal">
+            <div class="ring-outer"></div>
+            <div class="ring-dashed"></div>
+            <span class="axis-mark axis-n">PERIMETER // 000&deg;</span>
+            <span class="axis-mark axis-s">SEALED // 180&deg;</span>
+            <span class="axis-mark axis-w">270&deg; // BOUND</span>
+            <span class="axis-mark axis-e">090&deg; // LOCKED</span>
+            <div class="seal-viewport">
+              <img src="Gemini_Generated_Image_nuh5chnuh5chnuh5.png" alt="VRAXXA DEFENSES Official Emblem" />
+            </div>
           </div>
         </div>
 
@@ -853,33 +904,33 @@
       </div>
     </div>
 
-    <section id="mandate">
+    <section id="thesis">
       <div class="container">
         <div class="sec-head">
-          <div class="sec-tag">// INSTITUTIONAL MANDATE</div>
-          <h2>Absolute Containment Against Malicious AI Agents</h2>
+          <div class="sec-tag">// 01 &mdash; THE CONTRARIAN THESIS</div>
+          <h2>You Do Not Negotiate With a Compromised Machine</h2>
           <p class="sec-sub">
-            Autonomous agents wield direct authority over APIs, production environments, and privileged enterprise state. A single hijacked goal or compromised tool chain converts an internal agent into an automated insider threat.
+            Autonomous agents hold direct execution authority over production APIs, treasury workflows, and privileged infrastructure. A single hijacked objective turns an internal agent into an automated insider adversary.
           </p>
         </div>
 
         <div class="mandate-grid">
           <div class="mandate-box">
             <p>
-              <strong>VRAXXA DEFENSES</strong> exists for one non-negotiable mission: <strong>containing malicious, compromised, and rogue AI agents at machine speed</strong>. Probabilistic safety filters rely on secondary language models that remain vulnerable to obfuscation, multi-turn manipulation, and systemic goal hijacking.
+              <strong>VRAXXA DEFENSES</strong> is dedicated to a singular mandate: <strong>containing malicious, compromised, and rogue AI agents at machine speed</strong>. Conventional safety layers rely on probabilistic models that remain vulnerable to obfuscation, multi-turn coercion, and systemic goal hijacking.
             </p>
             <p>
-              Our architecture enforces an uncompromising rule: <strong>trust is never delegated to a probabilistic model</strong>. Every directive entering or exiting an autonomous workflow is intercepted by an external, fail-closed containment boundary engineered to verify intent, isolate hostile behavior, and terminate unauthorized execution before damage occurs.
+              Our doctrine is absolute: <strong>sovereign control can never be delegated to a probabilistic model</strong>. Every directive entering or exiting an autonomous workflow is sealed inside an external, fail-closed containment boundary engineered to verify intent, isolate hostile behavior, and terminate unauthorized execution before impact.
             </p>
             <p>
-              VRAXXA serves institutions where silent data exfiltration, privilege escalation, or unverified autonomous action is unacceptable.
+              Built for institutions where silent exfiltration, privilege escalation, or unverified autonomous action is existential.
             </p>
           </div>
 
           <div class="doctrine-box">
-            <div class="doctrine-tag">OPERATIONAL DOCTRINE // ZERO COMPROMISE</div>
+            <div class="doctrine-tag">FIRST PRINCIPLES // ZERO COMPROMISE</div>
             <blockquote class="doctrine-quote">
-              “An autonomous system without an external, fail-closed containment boundary is not an asset—it is an unguarded execution surface.”
+              “An autonomous agent without an external, fail-closed containment boundary is not infrastructure—it is an unguarded attack surface.”
             </blockquote>
             <div class="doctrine-foot">
               VRAXXA DEFENSES &mdash; SOVEREIGN AI CONTAINMENT
@@ -889,19 +940,19 @@
       </div>
     </section>
 
-    <section id="capabilities">
+    <section id="architecture">
       <div class="container">
         <div class="sec-head">
-          <div class="sec-tag">// STRATEGIC CAPABILITIES</div>
-          <h2>Defense-in-Depth for Sovereign AI Operations</h2>
+          <div class="sec-tag">// 02 &mdash; CONTAINMENT ARCHITECTURE</div>
+          <h2>Asymmetric Defense for Sovereign AI Operations</h2>
           <p class="sec-sub">
-            Engineered to lock down high-consequence agentic pipelines, enterprise APIs, and regulated decision systems without degrading production throughput.
+            Engineered to lock down high-consequence agentic pipelines, enterprise APIs, and regulated decision systems without sacrificing low-latency throughput.
           </p>
         </div>
 
         <div class="cap-grid">
           <div class="card">
-            <div class="card-num">01 // ROGUE AGENT CONTAINMENT</div>
+            <div class="card-num">I // PRE-EXECUTION BINDING</div>
             <h3>Autonomous Goal &amp; Tool Boundary</h3>
             <p>
               Eliminates goal hijacking, privilege escalation, and unauthorized tool invocation by enforcing strict pre-execution boundaries across every agent action.
@@ -914,7 +965,7 @@
           </div>
 
           <div class="card">
-            <div class="card-num">02 // ADVERSARIAL CORRELATION</div>
+            <div class="card-num">II // ADVERSARIAL CORRELATION</div>
             <h3>Multi-Session Threat Intelligence</h3>
             <p>
               Detects slow-burn reconnaissance and coordinated probing across separate sessions and identities, automatically quarantining persistent threat actors.
@@ -927,7 +978,7 @@
           </div>
 
           <div class="card">
-            <div class="card-num">03 // ACTIVE DECEPTION</div>
+            <div class="card-num">III // ACTIVE DECEPTION</div>
             <h3>Dynamic Labyrinth &amp; Friction</h3>
             <p>
               Rotates defensive topologies continuously and diverts hostile actors into sealed synthetic decoy environments while applying adaptive latency friction.
@@ -940,7 +991,7 @@
           </div>
 
           <div class="card">
-            <div class="card-num">04 // DUAL-CORE ARBITRATION</div>
+            <div class="card-num">IV // DUAL-CORE ARBITRATION</div>
             <h3>Isolated Execution &amp; Egress Control</h3>
             <p>
               Separates cognitive synthesis from deterministic boundary verification, auditing every outbound response against strict data-loss and domain policies.
@@ -953,7 +1004,7 @@
           </div>
 
           <div class="card">
-            <div class="card-num">05 // CRYPTOGRAPHIC ATTESTATION</div>
+            <div class="card-num">V // CRYPTOGRAPHIC ATTESTATION</div>
             <h3>Non-Repudiable Ed25519 Audit Trail</h3>
             <p>
               Every authorization, containment enforcement, and policy change is chained and signed asymmetrically—delivering verifiable proof for compliance and forensics.
@@ -966,7 +1017,7 @@
           </div>
 
           <div class="card">
-            <div class="card-num">06 // SOVEREIGN COMMAND</div>
+            <div class="card-num">VI // SOVEREIGN COMMAND</div>
             <h3>Real-Time SOC &amp; Tenant Governance</h3>
             <p>
               Centralized multi-tenant control plane with live telemetry, instant lockdown switches, per-tenant rate quotas, and signed webhook alerting.
@@ -984,7 +1035,7 @@
     <section id="telemetry">
       <div class="container">
         <div class="sec-head">
-          <div class="sec-tag">// VERDICT TELEMETRY</div>
+          <div class="sec-tag">// 03 &mdash; VERDICT TELEMETRY</div>
           <h2>Deterministic, Auditable Gateway Responses</h2>
           <p class="sec-sub">
             Inspect how VRAXXA DEFENSES classifies, contains, and cryptographically signs each directive passing through the perimeter.
@@ -1016,7 +1067,7 @@
     <section id="integration">
       <div class="container">
         <div class="sec-head">
-          <div class="sec-tag">// GATEWAY INTEGRATION</div>
+          <div class="sec-tag">// 04 &mdash; GATEWAY INTEGRATION</div>
           <h2>Deploy in Minutes Without Refactoring Models</h2>
           <p class="sec-sub">
             Place VRAXXA DEFENSES directly in front of your autonomous agents or LLM endpoints via a single authenticated HTTPS call.
@@ -1040,7 +1091,7 @@
     <section id="tiers">
       <div class="container">
         <div class="sec-head">
-          <div class="sec-tag">// DEPLOYMENT TIERS</div>
+          <div class="sec-tag">// 05 &mdash; DEPLOYMENT TIERS</div>
           <h2>Institutional Licensing &amp; Capacity</h2>
           <p class="sec-sub">
             Every tier includes fail-closed perimeter enforcement, dual-core execution arbitration, and Ed25519 signed audit records.
@@ -1101,16 +1152,14 @@
     <div class="container">
       <div class="footer-top">
         <div class="footer-brand">
-          <svg width="26" height="26" viewBox="0 0 200 200" fill="none" aria-hidden="true">
-            <polygon points="100,10 127,37 163,37 163,73 190,100 163,127 163,163 127,163 100,190 73,163 37,163 37,127 10,100 37,73 37,37 73,37" fill="#090304" stroke="#dc2626" stroke-width="10"/>
-            <rect x="42" y="42" width="116" height="116" fill="none" stroke="#dc2626" stroke-width="8"/>
-            <polygon points="100,16 184,100 100,184 16,100" fill="none" stroke="#dc2626" stroke-width="8"/>
-          </svg>
-          VRAXXA DEFENSES
+          <div class="footer-sigil-mini">
+            <img src="Gemini_Generated_Image_nuh5chnuh5chnuh5.png" alt="VRAXXA Sigil" />
+          </div>
+          <div>VRAXXA <span>DEFENSES</span></div>
         </div>
         <div class="footer-nav">
-          <a href="#mandate">MANDATE</a>
-          <a href="#capabilities">CAPABILITIES</a>
+          <a href="#thesis">THESIS</a>
+          <a href="#architecture">ARCHITECTURE</a>
           <a href="#telemetry">TELEMETRY</a>
           <a href="#tiers">DEPLOYMENT</a>
           <a href="https://vraxxa.mathiassaeder.com/soc" target="_blank" rel="noopener">SOC CONSOLE</a>
@@ -1120,16 +1169,11 @@
       <div class="footer-bottom">
         <div>&copy; 2026 VRAXXA DEFENSES. All rights reserved. Sovereign AI Containment Infrastructure.</div>
 
-        <!-- Discreet Mathias-Saeder Group Emblem -->
+        <!-- Discreet MATHIAS-SAEDER GROUP Emblem -->
         <a href="https://mathiassaeder.com" target="_blank" rel="noopener" class="parent-holding" title="MATHIAS-SAEDER GROUP">
-          <svg width="28" height="32" viewBox="0 0 120 136" fill="none" aria-hidden="true">
-            <!-- Castle Battlement Crown -->
-            <path d="M16 14 H34 V22 H51 V12 L60 10 L69 12 V22 H86 V14 H104 V34 L60 26 L16 34 Z" fill="#a1a1aa"/>
-            <!-- Left Shield Half + Bold Geometric M -->
-            <path d="M16 41 L57 33 V126 L16 102 Z M26 52 V95 H35 V70 L43 84 L51 70 V95 H57 V46 L43 68 L29 49 Z" fill="#a1a1aa" fill-rule="evenodd"/>
-            <!-- Right Shield Half + Bold Geometric S -->
-            <path d="M63 33 L104 41 V56 H75 V66 H104 V102 L63 126 V108 H92 V96 H63 Z" fill="#a1a1aa"/>
-          </svg>
+          <div class="parent-shield-crop">
+            <img src="mathiassaederbsinesslogo2.jpg" alt="MATHIAS-SAEDER GROUP Crest" />
+          </div>
           <div class="parent-holding-text">
             A MATHIAS-SAEDER GROUP COMPANY
             <span>SOVEREIGN TECHNOLOGY HOLDING</span>
